@@ -69,13 +69,10 @@ Flow is strict about **realistic children**, especially when a child's photo is 
 face are marked ⚠️. For those:
 1. Try the main prompt with the `Wren9` full-body sheet.
 2. If Flow refuses, use the **SAFE** line instead: Wren from behind, in silhouette, or only her hands.
-3. If Flow refuses every version of a shot, use TEXT mode without any Wren ingredient and describe "a small figure
+3. If Flow refuses every version of a shot, generate the image without any Wren ingredient and describe "a small figure
    in a grey tunic seen from behind".
 
 Wren at 17 (`Wren17`) is an adult-looking character and should generate normally.
-
----
-
 
 If a shot has a **SAFE image** but no SAFE video, animate the SAFE image with the main video prompt: Flow follows the
 start frame, so the framing from the image is kept.
