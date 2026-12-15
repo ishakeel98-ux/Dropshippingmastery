@@ -83,21 +83,24 @@ Sound: a tiny toy squeak, quiet kitchen.
 
 ## Clip 3 (16–24s): "Fiber."
 
+**Best way:** make this clip with **Extend** from clip 2, so the same pizza box carries on. If you'd rather use a start image, use the Gemini prompt below.
+
 **Gemini image prompt:**
 ```
 Photorealistic vertical 9:16 image, same kitchen, same dad and toddler girl, identical faces and clothes.
-Medium shot of the kitchen table. The toddler girl in her high chair has both tiny hands on the closed pizza box lid, sliding it away from Dad, with a satisfied face. Dad sits beside her holding one piece of broccoli on a fork, looking sad.
-Only these 2 people. No text, no logos.
+Medium shot of the kitchen table. The SAME open pizza box from before is still on the table directly in front of Dad, with the pizza slices inside. The toddler girl's white high chair is pushed right up against the table beside Dad, and she is reaching one tiny hand toward the open lid of that pizza box. Dad sits holding one piece of broccoli on a fork, looking sad.
+Only these 2 people. Only ONE pizza box on the table. No text, no logos.
 ```
 
 **Flow prompt:**
 ```
 Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in the scene. Same faces and clothes throughout. Light, wholesome family comedy. No music, no text, no subtitles.
+There is only ONE pizza box in the whole video: the same open box that is already on the table in front of Dad. No new box appears. The box is never folded, built or carried in. It stays on the table in front of Dad the whole time.
 
-[0-3s] The toddler girl slides the closed pizza box away from Dad to her side of the table and pats the lid: "Confiscated."
-[3-5s] Dad, pretending to be shocked: "That's my pizza!"
-[5-8s] The toddler girl points at his fork of broccoli: "Fiber." Dad takes a small bite of broccoli and makes a funny sad face at the camera.
-Sound: the box sliding, a funny sad sigh from Dad.
+[0-3s] The toddler girl reaches over from her high chair and pushes the lid of the open pizza box closed. The lid shuts with a soft thump. She pats the closed lid twice: "Confiscated."
+[3-5s] Dad looks at the closed box, pretending to be shocked: "That's my pizza!"
+[5-8s] The toddler girl points at his fork of broccoli: "Fiber." Dad takes a small bite of broccoli and makes a funny sad face at the camera. The closed pizza box stays on the table in front of him.
+Sound: the cardboard lid closing, a funny sad sigh from Dad.
 ```
 
 ---
