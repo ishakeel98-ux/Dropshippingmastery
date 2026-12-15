@@ -1,0 +1,412 @@
+# Tiny Boss Family: "Lou's Health Plan" (5 Shorts)
+
+**Series idea:** Dad's doctor says he needs to get healthy. Lou (11 months old) takes over. Each Short is one day of her plan, so viewers come back for the next "day".
+
+| # | Short | Title | Length |
+|---|---|---|---|
+| 1 | The Pizza Police | Day 1 of Putting My Dad on a Health Plan 🍕 | ~24s |
+| 2 | The Phone Bandit | Day 2: Dad Left His Phone for ONE Minute 📱 | ~24s |
+| 3 | Operation Console | Day 3: Dad Went for Snacks… His Console Disappeared 🎮 | ~24s |
+| 4 | The Walk with Grandpa | Day 4: Grandpa Took Her for a Walk… 🐶 | ~24s |
+| 5 | The New Trainer | Day 5: She Brought Home Dad's New Personal Trainer 🐶😂 | ~24s |
+
+---
+
+## How to make each Short
+
+1. **Gemini:** attach the 2 reference pictures below, paste the **image prompt** for the clip, and generate. Check the image: correct faces, no extra people, vertical 9:16.
+2. **Flow:** Video → **Frames** → put the Gemini image as the **first frame** → **9:16** → 720p → **8 sec** → **x2**. Paste the **Flow prompt** for that clip.
+3. Keep the best of each x2 pair and join the 3 clips in order (Scene Builder or CapCut).
+4. Send the finished video for captions and a thumbnail.
+
+**Reference pictures to attach in Gemini (every time):**
+
+- **Lou:** https://ai-thumbnails.s3.amazonaws.com/editor/8885cf21-896c-4287-b626-b8baa0174c67/cbf120df-b9ee-43b8-9f1c-38a9af71a3e8.jpeg
+- **Family (for Dad and Grandpa):** https://ai-thumbnails.s3.amazonaws.com/editor/8885cf21-896c-4287-b626-b8baa0174c67/d2242e54-18e6-4a5c-9208-a06e37fc4f50.jpeg
+
+**The cast:**
+
+- **Lou:** 11-month-old baby girl, big hazel eyes, tiny top-knot, cream knit cardigan over a white onesie, small round tortoiseshell glasses on a beaded string. Calm, deadpan, bossy.
+- **Dad Mike:** mid 30s, short brown hair, light stubble, navy quarter-zip sweater, dark jeans.
+- **Grandpa Frank:** early 70s, white hair, thick white mustache, green flannel shirt.
+- **Biscuit (the puppy):** fluffy golden retriever puppy (appears in Shorts 4 and 5).
+
+**Words to avoid in prompts with Lou:** PlayStation, PS5, logos, bathroom interior, "mature", "rated", "secret", "don't tell". "PlayStation" and "washroom" can still go in titles.
+
+---
+
+# SHORT 1: THE PIZZA POLICE 🍕
+
+**Title:** Day 1 of Putting My Dad on a Health Plan 🍕😂  
+**Hashtags:** #shorts #funnybaby #dadlife #healthyeating #tinybossfamily
+
+## Clip 1 (0–8s): "Put it down."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the baby girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2. Keep their faces exactly the same.
+A bright home kitchen, daytime, medium shot. Dad sits at the kitchen table holding a big cheesy pepperoni pizza slice up to his open mouth, about to take a bite. An open pizza box on the table. The baby girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits in a white high chair right beside him, staring at him with a very serious face. A small plate of broccoli sits on her high chair tray.
+Only these 2 people in the image. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-2s] Dad is about to bite the pizza. The baby says flatly: "Put it down."
+[2-4s] Dad freezes with his mouth wide open, eyes sliding toward her.
+[4-6s] The baby slides her plate of broccoli across the table toward him: "Doctor's orders."
+[6-8s] Dad, offended: "You're not a doctor!"
+AUDIO: quiet kitchen room tone, plate sliding.
+```
+
+## Clip 2 (8–16s): "Now I am."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same kitchen, same dad and baby from the references, identical faces and clothes.
+Close-up two-shot from the chest up. Dad holds the pizza slice and looks at the baby with an offended face. The baby girl in her high chair is putting a small colorful toy stethoscope around her neck, looking at him seriously over her round glasses.
+Only these 2 people. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-3s] The baby finishes putting the toy stethoscope around her neck and says: "Now I am."
+[3-5s] She presses the toy stethoscope against Dad's chest and listens with a serious face.
+[5-8s] The baby shakes her head slowly: "Too much cheese." Dad's shoulders drop.
+AUDIO: a tiny toy squeak, room tone.
+```
+
+## Clip 3 (16–24s): "Fiber."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same kitchen, same dad and baby, identical faces and clothes.
+Medium shot of the kitchen table. The baby girl in her high chair is holding the big pepperoni pizza slice with both tiny hands and taking a happy bite, cheese stretching. Dad sits beside her holding one small piece of broccoli, staring at her in disbelief.
+Only these 2 people. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-3s] The baby chews the pizza happily. Dad, shocked: "You're eating my pizza!"
+[3-5s] The baby, chewing: "For safety."
+[5-8s] The baby breaks off the crust and hands only the crust to Dad: "Fiber." Dad holds the crust sadly and stares at the camera.
+AUDIO: happy chewing, a sad little sigh from Dad.
+```
+
+---
+
+# SHORT 2: THE PHONE BANDIT 📱
+
+**Title:** Day 2: Dad Left His Phone for ONE Minute 📱😂  
+**Hashtags:** #shorts #funnybaby #screentime #dadlife #tinybossfamily
+
+## Clip 1 (0–8s): "Don't touch anything."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the baby girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2, faces identical.
+A cozy living room in the evening, warm lamp light. A beige two-seat couch facing the camera, straight-on medium-wide shot. A hallway doorway on the LEFT side of the frame. Dad sits on the RIGHT seat holding his smartphone (screen facing away from the camera), smiling at it. The baby girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits on the LEFT seat next to a big fluffy grey cushion, watching the phone.
+Only these 2 people. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. ONLY 2 PEOPLE EXIST: the dad and the baby girl. When Dad leaves, his seat stays EMPTY; nobody else appears or sits there. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-3s] Dad puts the phone down on the couch between them, stands up and points at the baby: "Be right back. Don't touch anything."
+[3-5s] Dad walks out through the LEFT doorway. His seat stays empty.
+[5-8s] The baby waits one second, then calmly slides the phone under her fluffy cushion and sits on top of it, hands folded.
+AUDIO: footsteps leaving, cushion rustle.
+```
+
+## Clip 2 (8–16s): "What phone?"
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same living room, same couch, same dad and baby, identical faces and clothes.
+Dad stands beside the RIGHT seat of the couch, bending over and patting the empty couch cushion with a confused face. The baby girl sits on the LEFT seat on top of the fluffy grey cushion, hands folded in her lap, looking innocent. The phone is not visible.
+Only these 2 people. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-2s] Dad pats the empty couch: "Where's my phone?"
+[2-4s] The baby looks up at him innocently: "What phone?"
+[4-8s] Dad lifts the cushions on his side, looks under the couch, then checks inside a plant pot beside the couch, getting more confused. The baby stays seated on her cushion, perfectly still.
+AUDIO: cushions moving, Dad muttering.
+```
+
+## Clip 3 (16–24s): "He's on a break."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same living room, same dad and baby, identical faces and clothes.
+Medium shot of the couch. The baby girl sits on the LEFT seat holding the smartphone to her ear with both tiny hands, a serious businesslike face. Dad stands to the right, frozen, staring at her with his mouth open.
+Only these 2 people. No text, no logos, phone screen not visible.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-3s] The baby holds the phone to her ear and speaks into it calmly: "Hello? He's on a break."
+[3-5s] The baby pauses, listening: "Forever."
+[5-8s] She hangs up, slides the phone back under her cushion and sits on it again, staring at Dad. Dad slowly sits down on the floor in defeat.
+AUDIO: a phone ringtone at the very start, then room tone.
+```
+
+---
+
+# SHORT 3: OPERATION CONSOLE 🎮
+
+**Title:** Day 3: Dad Went for Snacks… His PlayStation Disappeared 🎮😂  
+**Hashtags:** #shorts #funnybaby #gamerdad #gta6 #tinybossfamily
+
+## Clip 1 (0–8s): "Snack time."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the baby girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2, faces identical.
+Cozy living room in the evening. Dad sits on a beige couch holding a black game controller, leaning forward excitedly. On the low wooden coffee table in front of him sits a plain white game console box with no logo and a black cable running off-screen to the right. A soft blue TV glow from the right; the TV itself is not visible. A doorway on the LEFT. The baby girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits on the rug beside the coffee table next to an open wicker toy basket full of stuffed animals, including a big brown teddy bear.
+Only these 2 people. No text, no logos, no game screen.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. ONLY 2 PEOPLE EXIST: the dad and the baby girl. When Dad leaves, his seat stays EMPTY; nobody else appears. Same faces and clothes the whole time. The TV screen is never visible. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-3s] Dad puts the controller on the coffee table and stands up: "Snack time!"
+[3-4s] Dad walks out through the LEFT doorway. The couch stays empty.
+[4-8s] The baby crawls to the coffee table, pulls the white console box off it and drags it into her toy basket, then covers it with stuffed animals.
+AUDIO: footsteps leaving, the cable sliding, soft thud.
+```
+
+## Clip 2 (8–16s): The teddy swap
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same living room, same baby, identical face and clothes. Dad is NOT in this image.
+Medium shot. The empty beige couch. On the coffee table, where the console was, a big brown teddy bear now sits upright with the black cable resting in its paw and the game controller propped in its lap. The baby girl sits on the rug beside the coffee table, arranging the controller in the teddy bear's lap, very focused.
+Only the baby in the image. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. ONLY THE BABY IS IN THIS CLIP. Nobody else appears, the couch stays empty. Same face and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-4s] The baby carefully places the controller in the teddy bear's paws and pats the bear's head twice.
+[4-6s] The baby whispers to the teddy bear: "Your turn."
+[6-8s] The baby crawls back to her toy basket and sits in front of it, hands folded, looking innocent.
+AUDIO: soft room tone, faint footsteps coming closer.
+```
+
+## Clip 3 (16–24s): "What level are you on?"
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same living room, same dad and baby, identical faces and clothes.
+Dad stands beside the coffee table holding a big bag of potato chips, frozen, staring in shock at the teddy bear sitting where his console used to be, the controller in the bear's lap. The baby girl sits on the rug in front of her toy basket, hands folded, looking innocent.
+Only these 2 people. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-2s] Dad, shocked: "Where's my console?!"
+[2-4s] The baby: "Teddy's turn."
+[4-6s] Dad slowly looks at the teddy bear, then sits on the couch next to it.
+[6-8s] Dad, quietly, to the teddy bear: "...What level are you on?" The baby facepalms with one tiny hand.
+AUDIO: chip bag crinkle, room tone.
+```
+
+---
+
+# SHORT 4: THE WALK WITH GRANDPA 🐶
+
+**Title:** Day 4: Grandpa Took Her for a Walk… She Came Back with a DOG 🐶😂  
+**Hashtags:** #shorts #funnybaby #grandpa #puppy #tinybossfamily
+
+## Clip 1 (0–8s): "Prove it."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, a still from a smartphone video. Use the baby girl from reference image 1 and the grandpa (white hair, thick white mustache, green flannel shirt) from reference image 2, faces identical.
+A sunny suburban sidewalk with green trees and a white picket fence, daytime. Grandpa pushes the baby in a grey stroller toward the camera, smiling proudly. The baby girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits in the stroller looking up at him, unimpressed.
+Only these 2 people. No other people on the street, no text.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the grandpa and the baby girl. Nobody else exists, no other people on the street. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-4s] Grandpa pushes the stroller slowly, smiling: "Fresh air, kiddo. In my day, I walked ten miles to school."
+[4-6s] The baby looks up at him: "Prove it."
+[6-8s] Grandpa stops smiling, sighs, and starts pushing the stroller a little faster.
+AUDIO: birds chirping, stroller wheels on the sidewalk.
+```
+
+## Clip 2 (8–16s): "Him."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same sunny sidewalk, same grandpa and baby, identical faces and clothes.
+Grandpa sits on a wooden bench, out of breath, wiping his forehead with a handkerchief, the stroller parked beside him. The baby girl in the stroller is pointing excitedly at a fluffy golden retriever puppy sitting by the white picket fence, wagging its tail and looking at her.
+Only these 2 people and the puppy. No other people, no text.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the grandpa and the baby girl, plus one golden retriever puppy. Nobody else exists. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-2s] Grandpa, panting on the bench: "Just... one minute."
+[2-5s] The puppy trots over to the stroller, wagging its tail, and puts its front paws on the stroller. The baby pats its head.
+[5-8s] The baby points at the puppy and looks at Grandpa: "Him."
+AUDIO: birds, Grandpa panting, a happy puppy yip.
+```
+
+## Clip 3 (16–24s): "Fair enough."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same sunny sidewalk, same grandpa and baby, identical faces and clothes.
+Grandpa stands beside the stroller looking down at the baby with a doubtful face. The fluffy golden retriever puppy sits happily in the stroller's lower basket, tongue out. The baby girl looks up at Grandpa, very serious.
+Only these 2 people and the puppy. No other people, no text.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the grandpa and the baby girl, plus the puppy. Nobody else exists. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-3s] Grandpa: "We should ask your dad first."
+[3-5s] The baby, not even looking at him: "No."
+[5-8s] Grandpa thinks for a moment, shrugs: "Fair enough." He starts pushing the stroller home, the puppy riding in the basket. The puppy barks once.
+AUDIO: stroller wheels, one happy puppy bark.
+```
+
+---
+
+# SHORT 5: THE NEW TRAINER 🐶
+
+**Title:** Day 5: She Brought Home Dad's New Personal Trainer 🐶😂  
+**Hashtags:** #shorts #funnybaby #puppy #dadlife #tinybossfamily
+
+## Clip 1 (0–8s): "Is that a DOG?!"
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the baby girl from reference image 1, and the dad (short brown hair, light stubble, navy quarter-zip sweater) and the grandpa (white hair, thick white mustache, green flannel shirt) from reference image 2, faces identical.
+A living room, daytime. Dad sits on the RIGHT end of a beige couch, secretly eating from a pizza box half-hidden behind a cushion. On the LEFT side of the frame the front door is open: Grandpa stands in the doorway holding the baby girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) on his hip, and a fluffy golden retriever puppy on a red leash stands at his feet.
+Only these 3 people and the puppy. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 3 PEOPLE: the dad, the grandpa and the baby girl, plus one puppy. Nobody else exists, no one else enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-2s] Dad quickly pushes the pizza box behind the cushion and looks up, guilty.
+[2-4s] Dad sees the puppy and drops his jaw: "Is that a DOG?!"
+[4-6s] The baby, on Grandpa's hip, points at Dad: "Your new trainer."
+[6-8s] Dad: "TRAINER?!" Grandpa nods seriously.
+AUDIO: the door creak, a puppy bark.
+```
+
+## Clip 2 (8–16s): "Twice a day."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same living room, same dad, grandpa and baby, identical faces and clothes.
+The fluffy golden retriever puppy has jumped onto the couch and is licking Dad's face while Dad laughs and leans back. Grandpa stands near the couch holding the baby girl on his hip. The baby girl watches with arms crossed, satisfied.
+Only these 3 people and the puppy. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 3 PEOPLE: the dad, the grandpa and the baby girl, plus the puppy. Nobody else exists. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-3s] The puppy licks Dad's face. Dad, laughing: "Okay, okay, he's cute!"
+[3-5s] The baby: "Walks. Twice a day."
+[5-8s] The puppy stops, sniffs the air, and pushes its nose behind the couch cushion where the pizza box is hidden. Dad freezes.
+AUDIO: puppy snuffling, Dad laughing then going silent.
+```
+
+## Clip 3 (16–24s): "Cardio."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same living room, same dad, grandpa and baby, identical faces and clothes.
+The fluffy golden retriever puppy is running across the living room floor toward the LEFT with a pizza slice in its mouth. Dad has jumped up from the couch, arms reaching out, chasing it. Grandpa stands to the side holding the baby girl on his hip; the baby is pointing at the puppy approvingly.
+Only these 3 people and the puppy. No text, no logos.
+```
+
+**Flow prompt:**
+```
+LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 3 PEOPLE: the dad, the grandpa and the baby girl, plus the puppy. Nobody else exists. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+
+ACTION AND DIALOGUE (exact English words only):
+[0-2s] The puppy runs off with the pizza slice. Dad chases it: "Hey! That's mine!"
+[2-4s] The baby, pointing at the puppy: "Good boy."
+[4-6s] Grandpa, deadpan: "He's already better at this than you, Michael."
+[6-8s] Dad and the puppy run in a circle around the room. The baby says calmly: "Cardio."
+AUDIO: puppy paws on the floor, Dad shouting, a happy bark.
+```
+
+---
+
+## Posting plan
+
+| Day | Short | Pinned comment |
+|---|---|---|
+| Day 1 | The Pizza Police 🍕 | "Day 2 tomorrow: Dad leaves his phone for one minute 📱" |
+| Day 2 | The Phone Bandit 📱 | "Should Lou give the phone back? 🤔" |
+| Day 3 | Operation Console 🎮 | "What level do you think Teddy is on? 😂" |
+| Day 4 | The Walk with Grandpa 🐶 | "Name the puppy! 🐶 Best name wins" |
+| Day 5 | The New Trainer 🐶 | "Watch the full Health Plan series in the playlist 👆" |
+
+**Description for every Short (change the first line):**
+```
+Day 1 of Lou putting Dad on a health plan… he did not see this coming. 😂
+
+Lou is 11 months old and she runs this family. 👶💼
+Watch the whole Health Plan series in our playlist!
+
+⚠️ Made with AI. All characters are fictional. No real children appear in this video.
+
+#shorts #funnybaby #dadlife #tinybossfamily
+```
+
+**Playlist:** create "Lou's Health Plan 🍕🐶 (Full Series)" and add all 5 in order.
+
+**Bonus:** joined together, the 5 Shorts make a 2-minute video, a good start for a long-form episode.
+
+---
+
+## Fixing problems
+
+- **An extra person appears:** regenerate the **Gemini image first**. A clean start image is the best protection.
+- **Someone sits in Dad's empty seat** (Shorts 2 and 3): regenerate. The prompt says the seat stays empty.
+- **Lou's face changes:** reply in Gemini "Keep the baby's face exactly like reference image 1".
+- **The image is square or landscape:** reply "Make it vertical 9:16", or crop it before using it in Flow.
+- **Flow blocks a prompt:** remove brand names and anything about bathrooms, ratings or secrets.
+- **Lines are cut off:** shorten the line. Veo works best with lines of 6 words or fewer.
