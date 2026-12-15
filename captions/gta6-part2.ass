@@ -1,0 +1,28 @@
+[Script Info]
+Title: GTA 6 Part 2 - Tiny Boss Family
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dad,Montserrat Black,104,&H0000E5FF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,8,5,2,40,40,700,1
+Style: Lou,Montserrat Black,104,&H00B46FFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,8,5,2,40,40,700,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:01.50,Dad,Dad,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}THE NEW TRAILER
+Dialogue: 0,0:00:01.50,0:00:02.90,Dad,Dad,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}JUST DROPPED!
+Dialogue: 0,0:00:06.00,0:00:07.90,Dad,Dad,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}DON'T TELL MOMMY.
+Dialogue: 0,0:00:08.20,0:00:09.10,Lou,Lou,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}NO SCREENS
+Dialogue: 0,0:00:09.10,0:00:10.10,Lou,Lou,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}AFTER SEVEN.
+Dialogue: 0,0:00:10.20,0:00:11.50,Dad,Dad,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}THAT RULE
+Dialogue: 0,0:00:11.50,0:00:13.00,Dad,Dad,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}IS FOR YOU!
+Dialogue: 0,0:00:13.30,0:00:15.50,Lou,Lou,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}NOT ANYMORE.
+Dialogue: 0,0:00:16.20,0:00:17.10,Dad,Dad,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}PLEASE!
+Dialogue: 0,0:00:17.10,0:00:18.10,Dad,Dad,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}IT'S TEN YEARS!
+Dialogue: 0,0:00:18.30,0:00:19.50,Lou,Lou,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}YOU'RE 35.
+Dialogue: 0,0:00:19.50,0:00:21.00,Lou,Lou,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}STILL NO.
+Dialogue: 0,0:00:22.00,0:00:24.00,Lou,Lou,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx100\fscy100)}BEDTIME, MICHAEL.
