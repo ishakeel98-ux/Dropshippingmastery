@@ -35,70 +35,69 @@
 
 ---
 
-# SHORT 1: THE PIZZA POLICE 🍕
+# SHORT 1: THE PIZZA POLICE 🍕 (revised for Flow)
 
 **Title:** Day 1 of Putting My Dad on a Health Plan 🍕😂  
 **Hashtags:** #shorts #funnybaby #dadlife #healthyeating #tinybossfamily
+
+**What changed:** Flow blocks prompts where a baby **eats adult food** (a choking risk) or **touches an adult's body**. In this version Lou never eats the pizza. She takes it away and checks the **pizza** with her toy stethoscope, not Dad's chest. Every prompt calls her a **toddler girl**.
 
 ## Clip 1 (0–8s): "Put it down."
 
 **Gemini image prompt:**
 ```
-Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the baby girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2. Keep their faces exactly the same.
-A bright home kitchen, daytime, medium shot. Dad sits at the kitchen table holding a big cheesy pepperoni pizza slice up to his open mouth, about to take a bite. An open pizza box on the table. The baby girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits in a white high chair right beside him, staring at him with a very serious face. A small plate of broccoli sits on her high chair tray.
-Only these 2 people in the image. No text, no logos.
-```
-
-**Flow prompt:**
-```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
-
-ACTION AND DIALOGUE (exact English words only):
-[0-2s] Dad is about to bite the pizza. The baby says flatly: "Put it down."
-[2-4s] Dad freezes with his mouth wide open, eyes sliding toward her.
-[4-6s] The baby slides her plate of broccoli across the table toward him: "Doctor's orders."
-[6-8s] Dad, offended: "You're not a doctor!"
-AUDIO: quiet kitchen room tone, plate sliding.
-```
-
-## Clip 2 (8–16s): "Now I am."
-
-**Gemini image prompt:**
-```
-Photorealistic vertical 9:16 image, same kitchen, same dad and baby from the references, identical faces and clothes.
-Close-up two-shot from the chest up. Dad holds the pizza slice and looks at the baby with an offended face. The baby girl in her high chair is putting a small colorful toy stethoscope around her neck, looking at him seriously over her round glasses.
+Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the toddler girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2. Keep their faces exactly the same.
+A bright home kitchen, daytime, medium shot. Dad sits at the kitchen table holding a cheesy pizza slice near his mouth, smiling. An open pizza box on the table. The toddler girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits in a white high chair beside the table, looking at him with a serious face. A small bowl of steamed broccoli sits on the table in front of her.
 Only these 2 people. No text, no logos.
 ```
 
 **Flow prompt:**
 ```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in the scene. Same faces and clothes throughout. Light, wholesome family comedy. No music, no text, no subtitles.
 
-ACTION AND DIALOGUE (exact English words only):
-[0-3s] The baby finishes putting the toy stethoscope around her neck and says: "Now I am."
-[3-5s] She presses the toy stethoscope against Dad's chest and listens with a serious face.
-[5-8s] The baby shakes her head slowly: "Too much cheese." Dad's shoulders drop.
-AUDIO: a tiny toy squeak, room tone.
+[0-2s] Dad lifts the pizza slice toward his mouth. The toddler girl says calmly in a cute little voice: "Put it down."
+[2-4s] Dad stops, surprised, and lowers the slice.
+[4-6s] The toddler girl pushes the bowl of broccoli across the table toward him: "Doctor's orders."
+[6-8s] Dad laughs in disbelief: "You're not a doctor!"
+Sound: quiet kitchen, the bowl sliding on the table.
+```
+
+## Clip 2 (8–16s): "Too much cheese."
+
+**Gemini image prompt:**
+```
+Photorealistic vertical 9:16 image, same kitchen, same dad and toddler girl from the references, identical faces and clothes.
+Medium shot of the kitchen table. The toddler girl in her high chair wears a colorful plastic toy stethoscope around her neck and holds its round end over the open pizza box, as if examining the pizza, with a very serious face. Dad sits beside her watching, amused.
+Only these 2 people. No text, no logos.
+```
+
+**Flow prompt:**
+```
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in the scene. Same faces and clothes throughout. Light, wholesome family comedy. No music, no text, no subtitles.
+
+[0-2s] The toddler girl, wearing a toy stethoscope, says in a cute little voice: "Now I am."
+[2-5s] She holds the toy stethoscope over the pizza box and listens with a serious face, like a doctor.
+[5-8s] She shakes her head slowly: "Too much cheese." Dad covers his smile with his hand.
+Sound: a tiny toy squeak, quiet kitchen.
 ```
 
 ## Clip 3 (16–24s): "Fiber."
 
 **Gemini image prompt:**
 ```
-Photorealistic vertical 9:16 image, same kitchen, same dad and baby, identical faces and clothes.
-Medium shot of the kitchen table. The baby girl in her high chair is holding the big pepperoni pizza slice with both tiny hands and taking a happy bite, cheese stretching. Dad sits beside her holding one small piece of broccoli, staring at her in disbelief.
+Photorealistic vertical 9:16 image, same kitchen, same dad and toddler girl, identical faces and clothes.
+Medium shot of the kitchen table. The toddler girl in her high chair has both tiny hands on the closed pizza box lid, sliding it away from Dad, with a satisfied face. Dad sits beside her holding one piece of broccoli on a fork, looking sad.
 Only these 2 people. No text, no logos.
 ```
 
 **Flow prompt:**
 ```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in the scene. Same faces and clothes throughout. Light, wholesome family comedy. No music, no text, no subtitles.
 
-ACTION AND DIALOGUE (exact English words only):
-[0-3s] The baby chews the pizza happily. Dad, shocked: "You're eating my pizza!"
-[3-5s] The baby, chewing: "For safety."
-[5-8s] The baby breaks off the crust and hands only the crust to Dad: "Fiber." Dad holds the crust sadly and stares at the camera.
-AUDIO: happy chewing, a sad little sigh from Dad.
+[0-3s] The toddler girl slides the closed pizza box away from Dad to her side of the table and pats the lid: "Confiscated."
+[3-5s] Dad, pretending to be shocked: "That's my pizza!"
+[5-8s] The toddler girl points at his fork of broccoli: "Fiber." Dad takes a small bite of broccoli and makes a funny sad face at the camera.
+Sound: the box sliding, a funny sad sigh from Dad.
 ```
 
 ---
