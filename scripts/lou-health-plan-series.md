@@ -105,69 +105,70 @@ Sound: the cardboard lid closing, a funny sad sigh from Dad.
 
 ---
 
-# SHORT 2: THE PHONE BANDIT 📱
+# SHORT 2: THE PHONE BANDIT 📱 (Flow-safe version)
 
 **Title:** Day 2: Dad Left His Phone for ONE Minute 📱😂  
 **Hashtags:** #shorts #funnybaby #screentime #dadlife #tinybossfamily
+
+**Written in the same Flow-safe style as the revised Pizza Police:** Lou is a "toddler girl", the wording is gentle, and there's **only ONE phone** through the whole video, so Flow can't invent a second one.
+
+**Best way:** make **clip 1 from the Gemini image**, then clips 2 and 3 with **Extend**, so the couch, cushion and phone stay the same. The Gemini images for clips 2 and 3 are a backup.
 
 ## Clip 1 (0–8s): "Don't touch anything."
 
 **Gemini image prompt:**
 ```
-Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the baby girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2, faces identical.
-A cozy living room in the evening, warm lamp light. A beige two-seat couch facing the camera, straight-on medium-wide shot. A hallway doorway on the LEFT side of the frame. Dad sits on the RIGHT seat holding his smartphone (screen facing away from the camera), smiling at it. The baby girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits on the LEFT seat next to a big fluffy grey cushion, watching the phone.
+Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the toddler girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2. Keep their faces exactly the same.
+A cozy living room in the evening, warm lamp light. A beige two-seat couch facing the camera, straight-on medium-wide shot. An open hallway doorway on the LEFT side of the frame. Dad sits on the RIGHT seat smiling at his black smartphone (screen facing away from the camera). The toddler girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits on the LEFT seat beside a big fluffy grey cushion, watching the phone with a serious face.
 Only these 2 people. No text, no logos.
 ```
 
 **Flow prompt:**
 ```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. ONLY 2 PEOPLE EXIST: the dad and the baby girl. When Dad leaves, his seat stays EMPTY; nobody else appears or sits there. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in this home. When Dad steps out, his seat stays empty. There is only ONE phone in the whole video: Dad's black phone. Light, wholesome family comedy. No music, no text, no subtitles.
 
-ACTION AND DIALOGUE (exact English words only):
-[0-3s] Dad puts the phone down on the couch between them, stands up and points at the baby: "Be right back. Don't touch anything."
-[3-5s] Dad walks out through the LEFT doorway. His seat stays empty.
-[5-8s] The baby waits one second, then calmly slides the phone under her fluffy cushion and sits on top of it, hands folded.
-AUDIO: footsteps leaving, cushion rustle.
+[0-3s] Dad puts his black phone down on the couch between them, stands up and points playfully at the toddler girl: "Be right back. Don't touch anything."
+[3-5s] Dad walks out through the doorway on the left. His seat stays empty.
+[5-8s] The toddler girl waits a second, then slides the black phone under her fluffy grey cushion and sits on the cushion with her hands folded, looking innocent.
+Sound: footsteps fading, a soft cushion rustle.
 ```
 
 ## Clip 2 (8–16s): "What phone?"
 
-**Gemini image prompt:**
+**Gemini image prompt (backup if you don't use Extend):**
 ```
-Photorealistic vertical 9:16 image, same living room, same couch, same dad and baby, identical faces and clothes.
-Dad stands beside the RIGHT seat of the couch, bending over and patting the empty couch cushion with a confused face. The baby girl sits on the LEFT seat on top of the fluffy grey cushion, hands folded in her lap, looking innocent. The phone is not visible.
+Photorealistic vertical 9:16 image, same living room, same couch, same dad and toddler girl, identical faces and clothes.
+Dad stands beside the RIGHT seat of the couch, bending over and patting the empty seat with a confused face. The toddler girl sits on the LEFT seat on top of the fluffy grey cushion, hands folded in her lap, looking innocent. The phone is not visible anywhere.
 Only these 2 people. No text, no logos.
 ```
 
 **Flow prompt:**
 ```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in the scene. Same faces and clothes throughout. The phone stays hidden under the toddler girl's cushion the whole clip. Light, wholesome family comedy. No music, no text, no subtitles.
 
-ACTION AND DIALOGUE (exact English words only):
-[0-2s] Dad pats the empty couch: "Where's my phone?"
-[2-4s] The baby looks up at him innocently: "What phone?"
-[4-8s] Dad lifts the cushions on his side, looks under the couch, then checks inside a plant pot beside the couch, getting more confused. The baby stays seated on her cushion, perfectly still.
-AUDIO: cushions moving, Dad muttering.
+[0-2s] Dad walks back in from the doorway on the left and pats the empty couch seat: "Where's my phone?"
+[2-4s] The toddler girl looks up at him with big innocent eyes: "What phone?"
+[4-8s] Dad lifts the cushions on his own side, looks under the couch, then peeks inside a green plant pot beside the couch, more and more confused. The toddler girl stays perfectly still on her cushion.
+Sound: cushions moving, Dad muttering.
 ```
 
 ## Clip 3 (16–24s): "He's on a break."
 
-**Gemini image prompt:**
+**Gemini image prompt (backup if you don't use Extend):**
 ```
-Photorealistic vertical 9:16 image, same living room, same dad and baby, identical faces and clothes.
-Medium shot of the couch. The baby girl sits on the LEFT seat holding the smartphone to her ear with both tiny hands, a serious businesslike face. Dad stands to the right, frozen, staring at her with his mouth open.
-Only these 2 people. No text, no logos, phone screen not visible.
+Photorealistic vertical 9:16 image, same living room, same dad and toddler girl, identical faces and clothes.
+Medium shot of the couch. The toddler girl sits on the LEFT seat on her fluffy grey cushion, holding Dad's black phone to her ear with both tiny hands, with a serious businesslike face. Dad stands beside the couch on the right, frozen, staring at her with his mouth open.
+Only these 2 people. Only ONE phone. No text, no logos, phone screen not visible.
 ```
 
 **Flow prompt:**
 ```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in the scene. Same faces and clothes throughout. There is only ONE phone: Dad's black phone. Light, wholesome family comedy. No music, no text, no subtitles.
 
-ACTION AND DIALOGUE (exact English words only):
-[0-3s] The baby holds the phone to her ear and speaks into it calmly: "Hello? He's on a break."
-[3-5s] The baby pauses, listening: "Forever."
-[5-8s] She hangs up, slides the phone back under her cushion and sits on it again, staring at Dad. Dad slowly sits down on the floor in defeat.
-AUDIO: a phone ringtone at the very start, then room tone.
+[0-2s] A phone ringtone plays from under the toddler girl's cushion. Dad turns slowly toward her.
+[2-5s] The toddler girl calmly pulls the black phone out, holds it to her ear and says in a cute little voice: "Hello? He's on a break."
+[5-8s] She pauses: "Forever." She slides the phone back under her cushion and folds her hands. Dad sits down slowly on the rug, defeated, and looks at the camera.
+Sound: ringtone, then a quiet room, Dad's long sigh.
 ```
 
 ---
