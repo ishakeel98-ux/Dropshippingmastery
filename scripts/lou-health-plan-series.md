@@ -173,70 +173,71 @@ Sound: ringtone, then a quiet room, Dad's long sigh.
 
 ---
 
-# SHORT 3: OPERATION CONSOLE 🎮
+# SHORT 3: OPERATION CONSOLE 🎮 (Flow-safe version)
 
 **Title:** Day 3: Dad Went for Snacks… His PlayStation Disappeared 🎮😂  
 **Hashtags:** #shorts #funnybaby #gamerdad #gta6 #tinybossfamily
 
-## Clip 1 (0–8s): "Snack time."
+**Written in the same Flow-safe style as Days 1 and 2:** Lou is a "toddler girl", the wording is gentle, and there's **only ONE console and ONE teddy bear** through the whole video.
+
+**Best way:** make **clip 1 from the Gemini image**, then clips 2 and 3 with **Extend**, so the room, console and teddy stay the same. The Gemini images for clips 2 and 3 are a backup.
+
+## Clip 1 (0–8s): "Snack time!"
 
 **Gemini image prompt:**
 ```
-Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the baby girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2, faces identical.
-Cozy living room in the evening. Dad sits on a beige couch holding a black game controller, leaning forward excitedly. On the low wooden coffee table in front of him sits a plain white game console box with no logo and a black cable running off-screen to the right. A soft blue TV glow from the right; the TV itself is not visible. A doorway on the LEFT. The baby girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits on the rug beside the coffee table next to an open wicker toy basket full of stuffed animals, including a big brown teddy bear.
-Only these 2 people. No text, no logos, no game screen.
+Photorealistic vertical 9:16 image, a still from a smartphone home video. Use the toddler girl from reference image 1 and the dad (short brown hair, light stubble, navy quarter-zip sweater) from reference image 2. Keep their faces exactly the same.
+A cozy living room in the evening, warm lamp light, medium-wide shot. Dad sits on a beige couch holding a black game controller, smiling, leaning forward. On a low wooden coffee table in front of him sits one plain white game console with no logo. An open hallway doorway on the LEFT side of the frame. The toddler girl (tiny top-knot, cream knit cardigan, round tortoiseshell glasses on a beaded string) sits on the rug beside the coffee table next to an open wicker toy basket with one big brown teddy bear in it.
+Only these 2 people. No text, no logos, no TV screen visible.
 ```
 
 **Flow prompt:**
 ```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. ONLY 2 PEOPLE EXIST: the dad and the baby girl. When Dad leaves, his seat stays EMPTY; nobody else appears. Same faces and clothes the whole time. The TV screen is never visible. No music, no narrator, no text, no subtitles, no logos.
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in this home. When Dad steps out, the couch stays empty. There is only ONE white game console and ONE brown teddy bear in the whole video. No TV screen is visible. Light, wholesome family comedy. No music, no text, no subtitles.
 
-ACTION AND DIALOGUE (exact English words only):
-[0-3s] Dad puts the controller on the coffee table and stands up: "Snack time!"
-[3-4s] Dad walks out through the LEFT doorway. The couch stays empty.
-[4-8s] The baby crawls to the coffee table, pulls the white console box off it and drags it into her toy basket, then covers it with stuffed animals.
-AUDIO: footsteps leaving, the cable sliding, soft thud.
+[0-3s] Dad puts the black controller down on the coffee table, stands up and smiles: "Snack time!"
+[3-4s] Dad walks out through the doorway on the left. The couch stays empty.
+[4-8s] The toddler girl looks at the doorway, then gently slides the white game console off the coffee table and places it into her wicker toy basket, looking very focused.
+Sound: footsteps fading, a soft sliding sound.
 ```
 
-## Clip 2 (8–16s): The teddy swap
+## Clip 2 (8–16s): The teddy swap (Extend)
 
-**Gemini image prompt:**
+**Gemini image prompt (backup if you don't use Extend):**
 ```
-Photorealistic vertical 9:16 image, same living room, same baby, identical face and clothes. Dad is NOT in this image.
-Medium shot. The empty beige couch. On the coffee table, where the console was, a big brown teddy bear now sits upright with the black cable resting in its paw and the game controller propped in its lap. The baby girl sits on the rug beside the coffee table, arranging the controller in the teddy bear's lap, very focused.
-Only the baby in the image. No text, no logos.
+Photorealistic vertical 9:16 image, same living room, same toddler girl, identical face and clothes. Dad is not in this image.
+The empty beige couch. On the coffee table, where the console was, the big brown teddy bear now sits upright with the black game controller resting in its paws. The toddler girl sits on the rug beside the coffee table, patting the teddy bear's head with a serious face. The white console is out of sight inside the wicker basket.
+Only the toddler girl. No text, no logos.
 ```
 
 **Flow prompt:**
 ```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. ONLY THE BABY IS IN THIS CLIP. Nobody else appears, the couch stays empty. Same face and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the toddler girl is in this clip; the couch stays empty and no one else appears. Same face and clothes throughout. There is only ONE teddy bear and ONE controller. Light, wholesome family comedy. No music, no text, no subtitles.
 
-ACTION AND DIALOGUE (exact English words only):
-[0-4s] The baby carefully places the controller in the teddy bear's paws and pats the bear's head twice.
-[4-6s] The baby whispers to the teddy bear: "Your turn."
-[6-8s] The baby crawls back to her toy basket and sits in front of it, hands folded, looking innocent.
-AUDIO: soft room tone, faint footsteps coming closer.
+[0-4s] The toddler girl lifts the brown teddy bear out of her basket and sits it upright on the coffee table, then places the black controller in its paws.
+[4-6s] She pats the teddy bear's head and whispers in a cute little voice: "Your turn."
+[6-8s] She sits back down on the rug in front of her basket and folds her hands, looking innocent.
+Sound: a quiet room, faint footsteps coming closer at the end.
 ```
 
-## Clip 3 (16–24s): "What level are you on?"
+## Clip 3 (16–24s): "What level are you on?" (Extend)
 
-**Gemini image prompt:**
+**Gemini image prompt (backup if you don't use Extend):**
 ```
-Photorealistic vertical 9:16 image, same living room, same dad and baby, identical faces and clothes.
-Dad stands beside the coffee table holding a big bag of potato chips, frozen, staring in shock at the teddy bear sitting where his console used to be, the controller in the bear's lap. The baby girl sits on the rug in front of her toy basket, hands folded, looking innocent.
+Photorealistic vertical 9:16 image, same living room, same dad and toddler girl, identical faces and clothes.
+Dad stands beside the coffee table holding a bag of potato chips, frozen, staring at the brown teddy bear sitting on the coffee table with the controller in its paws. The toddler girl sits on the rug in front of her wicker basket, hands folded, looking innocent.
 Only these 2 people. No text, no logos.
 ```
 
 **Flow prompt:**
 ```
-LOCKED SHOT. Continue from the first frame exactly. Vertical 9:16, realistic smartphone home video, 8 seconds. The camera never moves, zooms or cuts. EXACTLY 2 PEOPLE: the dad and the baby girl. Nobody else exists, no one enters. Same faces and clothes the whole time. The baby speaks in a cute baby voice: calm, deadpan, bossy. No music, no narrator, no text, no subtitles, no logos.
+Vertical 9:16 realistic home video, 8 seconds, continuing from the first frame. Fixed camera on a tripod, no camera movement, no cuts. Only the dad and the toddler girl are in the scene. Same faces and clothes throughout. There is only ONE teddy bear, and the console stays hidden in the basket. Light, wholesome family comedy. No music, no text, no subtitles.
 
-ACTION AND DIALOGUE (exact English words only):
-[0-2s] Dad, shocked: "Where's my console?!"
-[2-4s] The baby: "Teddy's turn."
-[4-6s] Dad slowly looks at the teddy bear, then sits on the couch next to it.
-[6-8s] Dad, quietly, to the teddy bear: "...What level are you on?" The baby facepalms with one tiny hand.
-AUDIO: chip bag crinkle, room tone.
+[0-2s] Dad walks in from the doorway on the left holding a bag of chips, stops and stares at the coffee table: "Where's my console?!"
+[2-4s] The toddler girl says calmly in a cute little voice: "Teddy's turn."
+[4-6s] Dad slowly sits down on the couch next to the teddy bear and looks at it.
+[6-8s] Dad, quietly, to the teddy bear: "...What level are you on?" The toddler girl covers her face with one tiny hand.
+Sound: chip bag crinkle, a quiet room.
 ```
 
 ---
