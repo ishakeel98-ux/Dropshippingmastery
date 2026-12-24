@@ -1,8 +1,8 @@
 # Chat video maker
 One script file in, a finished widescreen video and a vertical Short out. Music and effects are original. AI logos (`logos/`, from the MIT-licensed lobehub icons) are trademarks of their owners, used only to identify each AI.
 
-    node render.js scripts/first-ai-to-say-2026.json wide
-    node render.js scripts/first-ai-to-say-2026.json short
+    node render.js scripts/first-ai-to-say-2027.json wide
+    node render.js scripts/first-ai-to-say-2027.json short
 
 Needs Node with Playwright, Python with numpy, ffmpeg, and the Inter and Noto Color Emoji fonts. Videos land in `out/`.
 
