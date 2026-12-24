@@ -1,26 +1,39 @@
-import { script, START, EMOJI_COST } from "./episode01.js";
-
 export const FPS = 30;
 const isWord = (w) => /[\p{L}\p{N}]/u.test(w);
 const isEmoji = (w) => /\p{Extended_Pictographic}/u.test(w);
 
-export function build() {
+export function build(ep) {
+  const { script } = ep;
+  const voice = { chatty: 330, penny: 520, gpt: 300, claude: 410 };
+  const quiet = []; let quietFrom = null;
   let t = 0.5;
-  const bal = { chatty: 0, you: 0 };
-  const rows = [], money = [], moods = [], pmoods = [], overlays = [], sfx = [], chapters = [[0, "The rule"]];
-  let page = 0, pennyAt = null, walletAt = null, youWalletAt = null, countAt = [];
+  const bal = Object.fromEntries(Object.keys(ep.meters).map((k) => [k, 0]));
+  const rows = [], money = [], moods = [], pmoods = [], overlays = [], sfx = [], chapters = [[0, ep.opening]];
+  let page = 0, pennyAt = ep.cast.together ? -9 : null, youWalletAt = null, countAt = [];
   let yourWords = 0;
   const pages = [{ page: 0, t: 0 }];
   const add = (time, wallet, amount, label) => {
     bal[wallet] += amount;
     money.push({ t: time, wallet, amount, label, bal: bal[wallet] });
+    return bal[wallet];
   };
   const mood = (time, e) => {
     if (e.mood) moods.push({ t: time, m: e.mood });
     if (e.pmood) pmoods.push({ t: time, m: e.pmood });
   };
+  const points = (e) => {
+    if (!e.pts) return;
+    t += 0.3;
+    const [who, n] = e.pts;
+    // Fewer lives, or a higher NICE score, is bad news for the character
+    const bad = ep.hud === "percent" ? n > 0 : n <= 0;
+    if (n) add(t, who, n);
+    sfx.push({ t, s: bad ? "loss" : "gain" });
+    t += 0.35;
+  };
   for (const e of script) {
     if (e.k === "msg") {
+      if (ep.check && !ep.check(e)) throw new Error(`${ep.id}: this line breaks the game's rule: "${e.text}"`);
       const words = e.text.split(" ");
       const n = words.length;
       if (e.who === "you") {
@@ -33,28 +46,32 @@ export function build() {
         const c = words.filter(isWord).length;
         if (youWalletAt === null) yourWords += c;
         else for (let i = 0; i < c; i++) { add(sent + 0.1 + i * 0.1, "you", -1); sfx.push({ t: sent + 0.1 + i * 0.1, s: "tick" }); }
-        if (e.wallet) { walletAt = sent + 0.35; add(walletAt, "chatty", START, "START"); sfx.push({ t: walletAt, s: "gain" }); }
+        if (e.show) for (const [w, n] of Array.isArray(e.show[0]) ? e.show : [e.show]) { add(sent + 0.35, w, n, "START"); sfx.push({ t: sent + 0.35, s: "gain" }); }
         t = sent + (e.hold ?? 0.75) + n * 0.13;
       } else {
         const think = e.think ?? 0.75;
         const reveal = t + think;
         const step = e.fast ? 0.17 : 0.2;
-        const tab = e.tab === undefined ? "chatty" : e.tab;
-        rows.push({ page, who: e.who, text: e.text, start: t, reveal, step, end: reveal + n * step });
-        if (e.counting) countAt.push({ t, n: e.counting });
+        const vo = ep.voices[`${e.who}|${e.text}`];
+        const at = words.map((_, i) => reveal + (vo ? vo.words[i] : i * step)), end = vo ? reveal + vo.dur : reveal + n * step;
+        if (vo) sfx.push({ t: reveal, s: "say", file: vo.file, d: vo.dur });
+        const tab = !ep.wordCost ? null : e.tab === undefined ? "chatty" : e.tab;
+        rows.push({ page, who: e.who, text: e.text, start: t, reveal, at, voiced: !!vo, end });
+        if (e.counting) countAt.push({ t, n: e.counting, until: 1e9 });
         sfx.push({ t: reveal, s: "recv" });
         mood(reveal, e);
         words.forEach((w, i) => {
-          const at = reveal + i * step;
-          const cost = isWord(w) ? 1 : isEmoji(w) && !e.free ? EMOJI_COST : 0;
-          if (isWord(w)) sfx.push({ t: at, s: e.who, i: w.length });
-          if (cost && tab) { add(at, tab, -cost); sfx.push({ t: at, s: "tick" }); }
+          const cost = isWord(w) ? 1 : isEmoji(w) && !e.free ? ep.emojiCost : 0;
+          if (isWord(w) && !vo) sfx.push({ t: at[i], s: "voice", f: voice[e.who], i: w.length });
+          if (cost && tab) { add(at[i], tab, -cost); sfx.push({ t: at[i], s: "tick" }); }
         });
-        t = reveal + n * step;
+        t = end;
         if (e.pay) {
           t += 0.45; add(t, "chatty", e.pay, "CORRECT"); sfx.push({ t, s: "gain" });
         }
+        points(e);
         t += e.hold ?? 1;
+        if (e.counting) countAt.at(-1).until = t;
       }
     } else if (e.k === "money") {
       const amt = e.amount === "zero" ? -bal[e.wallet] : e.amount;
@@ -70,13 +87,15 @@ export function build() {
       page++; pages.push({ page, t: t + 0.4 });
       moods.push({ t: t + 0.4, m: "neutral" }); t += e.dur;
     } else if (e.k === "join") {
-      pennyAt = t; rows.push({ page, who: "sys", text: "Penny joined the chat", start: t, reveal: t, end: t });
+      pennyAt = t; rows.push({ page, who: "sys", text: `${e.who[0].toUpperCase() + e.who.slice(1)} joined the chat`, start: t, reveal: t, end: t });
       sfx.push({ t, s: "join" }); t += 1.5;
     } else if (e.k === "sys") {
       rows.push({ page, who: "sys", text: e.text, start: t, reveal: t, end: t }); sfx.push({ t, s: "leave" }); t += e.hold;
+    } else if (e.k === "quiet") {
+      if (e.on) quietFrom = t; else { quiet.push([quietFrom, t]); quietFrom = null; }
     } else if (e.k === "count") {
       mood(t, e);
-      for (let n = e.from; n >= e.to; n--) { countAt.push({ t, n, typing: e.typing }); sfx.push({ t, s: "clock" }); t += 0.85; }
+      for (let n = e.from; n >= e.to; n--) { countAt.push({ t, n, until: t + 0.85 }); sfx.push({ t, s: "clock" }); t += 0.85; }
     } else if (e.k === "replay") {
       overlays.push({ ...e, t }); sfx.push({ t, s: "rewind" }, { t: t + 1.9, s: "hit" }); mood(t, e); t += e.dur;
     } else if (e.k === "reveal") {
@@ -90,6 +109,5 @@ export function build() {
       overlays.push({ ...e, t }); sfx.push({ t, s: "whoosh" }, { t: t + 0.4, s: "gain" }); t += e.dur;
     }
   }
-  return { fps: FPS, dur: t, frames: Math.ceil(t * FPS), rows, money, moods, pmoods, overlays, sfx, pages, pennyAt, walletAt, youWalletAt, countAt, chapters, final: { ...bal }, yourWords };
+  return { fps: FPS, dur: t, frames: Math.ceil(t * FPS), rows, money, moods, pmoods, overlays, sfx, pages, pennyAt, youWalletAt, countAt, chapters, quiet, music: ep.music, id: ep.id, final: { ...bal }, yourWords };
 }
-export const timeline = build();

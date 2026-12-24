@@ -1,7 +1,7 @@
 """Builds the whole soundtrack from code: no samples, so nothing to license."""
-import json, wave, numpy as np
+import json, subprocess, sys, wave, numpy as np
 SR = 44100
-T = json.load(open("out/timeline.json"))
+EP = sys.argv[1]; T = json.load(open(f"out/{EP}.json"))
 N = int((T["dur"] + 0.5) * SR)
 fx, music = np.zeros(N), np.zeros(N)
 rng = np.random.default_rng(7)
@@ -37,11 +37,15 @@ S = {
   "clock": (seq((0, tone(1900, .05, 70)), (.42, tone(1400, .05, 70))), .24),
   "rewind": (seq((0, whoosh(.8)), (0, .12 * tone(lambda t: 300 + 1500 * np.abs(np.sin(t * 16)), .8, 1))), .5),
 }
+spoken = []
 for e in T["sfx"]:
     s = e["s"]
     if s == "key": put(fx, noise(.03, 160, 2), e["t"], .06 + .03 * rng.random())
-    elif s in ("chatty", "penny"):           # robot babble: a couple of syllables per word
-        base = 330 if s == "chatty" else 520
+    elif s == "say":
+        x = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", e["file"], "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout, "<f4").astype(float)
+        loud = np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)); put(fx, x, e["t"], .17 / loud); spoken.append((e["t"], e["t"] + e["d"]))
+    elif s == "voice":           # robot babble: a couple of syllables per word
+        base = e["f"]
         for j in range(min(2, 1 + e["i"] // 5)):
             f = base * 2 ** (rng.integers(-3, 5) / 12); g = rng.uniform(.8, 1.25)
             v = tone(lambda t, f=f, g=g: f * (1 + (g - 1) * t / .085) * (1 + .03 * np.sin(2 * np.pi * 34 * t)), .085, 9, "sq")
@@ -49,8 +53,12 @@ for e in T["sfx"]:
     else: x, g = S[s]; put(fx, x, e["t"], g)
 
 # Music: soft sneaky groove, 104 bpm, two alternating sections; drops out for the big moments
-beat = 60 / 104
-chords = [[45, 60, 64], [41, 60, 65], [43, 59, 62], [40, 59, 64]], [[38, 57, 65], [45, 60, 64], [41, 57, 60], [40, 56, 62]]
+beat = 60 / T["music"]["bpm"]
+chords = [
+  ([[45, 60, 64], [41, 60, 65], [43, 59, 62], [40, 59, 64]], [[38, 57, 65], [45, 60, 64], [41, 57, 60], [40, 56, 62]]),   # sneaky
+  ([[38, 57, 65], [38, 58, 64], [43, 58, 62], [45, 57, 61]], [[34, 58, 62], [36, 55, 64], [38, 57, 65], [45, 57, 61]]),   # quiz show
+  ([[36, 60, 64], [45, 60, 64], [41, 57, 65], [43, 59, 65]], [[41, 60, 65], [40, 59, 64], [38, 57, 65], [43, 59, 62]]),   # playful
+][T["music"]["set"]]
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 end = [o for o in T["overlays"] if o["k"] == "end"][0]["t"]
 kick, hat, snap = tone(lambda t: 48 + 90 * np.exp(-35 * t), .25, 14), noise(.04, 110, 1) , noise(.12, 38, 3)
@@ -72,12 +80,15 @@ def duck(a, b, lvl):
 for o in T["overlays"]:
     if o["k"] in ("stamp", "replay", "reveal"): duck(o["t"], o["t"] + o["dur"] - .2, 0)
 c = T["countAt"]; duck(c[0]["t"] - .7, c[-1]["t"] + .85, 0)
-left = [r for r in T["rows"] if r["text"] == "You left the chat"][0]["start"]; duck(left, end, 0)
+for r in T["rows"]:
+    if r["text"] == "You left the chat": duck(r["start"], end, 0)
+for a, b in T["quiet"]: duck(a, b, 0)
+for a, b in spoken: duck(a - .1, b + .15, .45)
 k = int(.08 * SR); cs = np.cumsum(np.concatenate([np.full(k, g[0]), g])); g = (cs[k:] - cs[:-k]) / k
 music *= g[:N]
 fade = np.minimum(1, np.maximum(0, (T["dur"] - np.arange(N) / SR) / 2)); music *= fade
 mix = np.tanh((fx * 1.25 + music * .42) * 1.3)
 mix *= .89 / np.abs(mix).max()
-with wave.open("public/mix.wav", "wb") as w:
+with wave.open(f"public/{EP}.wav", "wb") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype("<i2").tobytes())
 print("audio ok", round(N / SR, 1), "s")

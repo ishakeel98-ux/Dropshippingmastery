@@ -3,12 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "timeline": "node scripts/build-timeline.mjs",
-    "audio": "python3 scripts/make_audio.py",
     "studio": "remotion studio src/index.jsx",
-    "video": "npm run timeline && npm run audio && remotion render src/index.jsx Episode out/raw.mp4 --crf=18 && npm run loudness",
-    "thumbnail": "remotion still src/index.jsx Thumbnail out/thumbnail-01.png",
-    "loudness": "ffmpeg -y -loglevel error -i out/raw.mp4 -c:v copy -af loudnorm=I=-15:TP=-1.5:LRA=7 -ar 48000 -c:a aac -b:a 192k -movflags +faststart out/episode-01.mp4"
+    "video": "bash scripts/make.sh"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.551",

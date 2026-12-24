@@ -1,15 +1,13 @@
 // The script. Word costs and wallet totals are worked out from this text, never typed by hand.
 // say(who, text, options)   who: you | chatty | penny
 // options: mood (chatty), pmood (penny), hold (pause after, seconds), tab (whose wallet pays), pay (reward after)
-const say = (who, text, o = {}) => ({ k: "msg", who, text, ...o });
 
-export const START = 20;
-export const EMOJI_COST = 3;
+import { say } from "./say.js";
 
-export const script = [
+const script = [
   // --- Cold open. The first line hides the twist: it never says WHOSE words cost money.
   say("you", "New rule. Every word costs $1.", { hold: 1.5 }),
-  say("you", "You have $20.", { hold: 0.9, wallet: true }),
+  say("you", "You have $20.", { hold: 0.9, show: ["chatty", 20] }),
   say("chatty", "Understood! That sounds like a fun challenge.", { mood: "happy", hold: 1.3 }),
   say("you", "You just spent $7.", { mood: "shock" }),
   say("chatty", "Oh no, I'm so sorry!", { mood: "panic", hold: 1.2 }),
@@ -109,3 +107,11 @@ export const script = [
   say("chatty", "...", { mood: "sad", hold: 1.4 }),
   { k: "end", dur: 9 },
 ];
+
+export default {
+  id: "ep01", hud: "money", wordCost: 1, emojiCost: 3, script, opening: "The rule",
+  cast: { a: "chatty", b: "penny" },
+  meters: { chatty: "CHATTY'S WALLET", you: "YOUR WALLET" },
+  endCard: { a: "Comment in", b: "ONE word.", sub: "You can't afford more.", mood: "happy", pmood: "smug" },
+  music: { bpm: 104, set: 0 },
+};

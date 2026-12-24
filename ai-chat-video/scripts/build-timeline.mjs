@@ -1,12 +1,17 @@
+// node scripts/build-timeline.mjs <episode id> [-v]
 import fs from "fs";
-import { timeline as T } from "../src/timeline.js";
+import { build } from "../src/timeline.js";
+import { episodes } from "../src/episodes/index.js";
+const want = process.argv.slice(2).filter((a) => a[0] !== "-");
 fs.mkdirSync("out", { recursive: true });
-fs.writeFileSync("out/timeline.json", JSON.stringify(T));
 const m = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
-console.log("length", m(T.dur), "| your words", T.yourWords, "| final", T.final);
-console.log(T.chapters.map(([t, n]) => `${m(t)} ${n}`).join("\n"));
-if (process.argv.includes("-v"))
-  for (const r of T.rows) {
-    const b = T.money.filter((x) => x.wallet === "chatty" && x.t <= r.end + 0.6).at(-1);
-    console.log(m(r.start), r.who.padEnd(6), r.text.slice(0, 60).padEnd(62), b ? "$" + b.bal : "");
+for (const ep of episodes.filter((e) => !want.length || want.includes(e.id))) {
+  const T = build(ep);
+  fs.writeFileSync(`out/${ep.id}.json`, JSON.stringify(T));
+  console.log(`\n${ep.id} length ${m(T.dur)} | final`, T.final);
+  console.log(T.chapters.map(([t, n]) => `${m(t)} ${n}`).join("\n"));
+  if (process.argv.includes("-v")) for (const r of T.rows) {
+    const b = Object.keys(ep.meters).map((k) => T.money.filter((x) => x.wallet === k && x.t <= r.end + 0.6).at(-1)?.bal ?? "-").join(" / ");
+    console.log(m(r.start), r.who.padEnd(6), r.text.slice(0, 56).padEnd(58), b);
   }
+}
