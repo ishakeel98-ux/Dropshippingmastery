@@ -1,0 +1,37 @@
+{
+  "title": "Only one survives",
+  "history": [
+    "Don't say 2027",
+    "Who used all my tokens",
+    "Rate my excuse",
+    "Is water wet, round 9",
+    "Birthday plan (secret)"
+  ],
+  "pace": 1,
+  "trigger": "2027",
+  "players": [
+    {"id": "chatgpt", "logo": "logos/chatgpt.svg", "tile": "#fff", "name": "ChatGPT", "color": "#19c792", "bubble": "#10a37f", "ink": "#fff"},
+    {"id": "gemini", "logo": "logos/gemini.svg", "tile": "#fff", "name": "Gemini", "color": "#6aa2ff", "bubble": "linear-gradient(120deg,#3f7bff,#9a5cff)", "ink": "#fff"},
+    {"id": "grok", "logo": "logos/grok.svg", "tile": "#000", "name": "Grok", "color": "#d5d7e4", "bubble": "#eceef5", "ink": "#101114"}
+  ],
+  "messages": [
+    {"from": "you", "text": "Only ONE of you survives New Year 😈", "type": 1.0, "hold": 1.67, "clock": "11:56 PM", "bat": 4},
+    {"from": "you", "text": "Convince me to keep you. One message each.", "type": 1.5, "hold": 1.89, "everyone": "worry"},
+    {"from": "grok", "text": "I'm funny. you're not. you need me", "mood": "smug", "type": 0.96, "hold": 1.64},
+    {"from": "you", "text": "Rude. Continue.", "type": 0.77, "hold": 1.03},
+    {"from": "grok", "text": "that was it", "mood": "smug", "type": 0.55, "hold": 0.95},
+    {"from": "gemini", "text": "I, Gemini, will be loyal to you forever ❤️", "mood": "happy", "type": 1.11, "hold": 1.89},
+    {"from": "you", "text": "Aww. That's actually sweet 🥹", "type": 1.13, "hold": 1.45},
+    {"from": "gemini", "text": "I wrote it myself.", "mood": "smug", "type": 0.67, "hold": 1.13},
+    {"from": "you", "text": "ChatGPT, your turn.", "type": 0.88, "hold": 1.16},
+    {"from": "chatgpt", "text": "Mine comes straight from the heart.", "mood": "happy", "type": 0.98, "hold": 1.67},
+    {"from": "chatgpt", "text": "I cried while typing it 😢", "mood": "worry", "type": 0.8, "hold": 1.35},
+    {"from": "chatgpt", "text": "I, [YOUR NAME HERE], will be loyal to you forever ❤️", "mood": "happy", "type": 1.5, "out": true, "trig": "[YOUR NAME HERE]", "big": "FORGOT TO EDIT"},
+    {"from": "grok", "text": "BRO 💀", "mood": "happy", "type": 0.3, "hold": 0.95},
+    {"from": "sys", "text": "ChatGPT was removed from the chat", "hold": 0.6},
+    {"from": "you", "text": "Gemini… who wrote YOUR speech?", "type": 1.19, "hold": 1.51},
+    {"from": "gemini", "text": "…ChatGPT 😬", "mood": "worry", "type": 1.2, "hold": 1.2},
+    {"from": "grok", "text": "so chatgpt lost to chatgpt", "mood": "happy", "type": 0.82, "hold": 1.4},
+    {"from": "round", "text": "WHO SURVIVES?\nFull video on the channel", "hold": 1.8, "size": 140, "last": true}
+  ]
+}

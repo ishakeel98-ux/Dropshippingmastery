@@ -1,0 +1,9 @@
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const L=n=>'data:image/svg+xml;base64,'+fs.readFileSync(path.join(__dirname,`../logos/${n}.svg`)).toString('base64');
+const A=[['chatgpt','#19c792','😰'],['gemini','#5b7cff','😱'],['claude','#e0724a','😬'],['grok','#ffffff','😎']];
+const html=`<!DOCTYPE html><meta charset="utf-8"><style>*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 40%,#a3123a,#3b1030 50%,#0d0818);font-family:Inter,"Noto Color Emoji",sans-serif;font-weight:900;color:#fff;letter-spacing:-.03em}
+.c{position:absolute;top:252px;width:236px;height:236px;border-radius:50%;display:flex;align-items:center;justify-content:center}</style>
+<div style="position:absolute;left:0;right:0;top:34px;text-align:center;font-size:178px;line-height:1;font-variant-numeric:tabular-nums;text-shadow:0 0 60px #ff2f55">11:59<span style="font-size:84px;margin-left:18px">PM</span></div>
+${A.map(([n,c,e],i)=>`<div class="c" style="left:${58+i*309}px;background:${n=='grok'?'#000':'#fff'};box-shadow:0 0 0 9px ${c},0 0 60px ${c}"><img src="${L(n)}" width="146" height="146"><span style="position:absolute;right:-24px;bottom:-22px;font-size:96px;line-height:1">${e}</span></div>`).join('')}
+<div style="position:absolute;left:150px;right:150px;top:546px;height:140px;border-radius:36px;background:#ffd23f;color:#17130a;font-size:94px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 60px #ffd23f88">Only ONE survives</div>`;
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720}});await p.setContent(html);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:path.join(__dirname,'only-one-survives.png')});await b.close()})()

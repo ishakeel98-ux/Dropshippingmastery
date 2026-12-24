@@ -31,6 +31,7 @@ for e in info["events"]:
     elif k=="round":
         add(fx,t,tone(160,45,.6,6),.8);add(fx,t,noise(.3,10,3),.35)
         for j,f in enumerate((440,554,659,880)):add(fx,t+.08*j,tone(f,f,.35,9),.2)
+    elif k=="tick":add(fx,t,tone(1900,1500,.05,70),.3)
     elif k=="slam":
         x=T(.9);add(fx,t-.9,np.sin(2*np.pi*np.cumsum(200+700*(x/.9)**2)/R)*(x/.9)**2,.13)
         add(fx,t,tone(200,38,.9,5),1);add(fx,t,noise(.35,12,4),.7)

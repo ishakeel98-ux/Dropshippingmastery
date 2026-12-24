@@ -1,0 +1,40 @@
+{
+  "title": "Only one survives",
+  "history": [
+    "Don't say 2027",
+    "Who used all my tokens",
+    "Rate my excuse",
+    "Is water wet, round 9",
+    "Birthday plan (secret)"
+  ],
+  "pace": 1.0,
+  "trigger": "2027",
+  "players": [
+    {"id": "chatgpt", "logo": "logos/chatgpt.svg", "tile": "#fff", "name": "ChatGPT", "color": "#19c792", "bubble": "#10a37f", "ink": "#fff"},
+    {"id": "gemini", "logo": "logos/gemini.svg", "tile": "#fff", "name": "Gemini", "color": "#6aa2ff", "bubble": "linear-gradient(120deg,#3f7bff,#9a5cff)", "ink": "#fff"},
+    {"id": "claude", "logo": "logos/claude.svg", "tile": "#fff", "name": "Claude", "color": "#ff8f66", "bubble": "#e2734c", "ink": "#fff"},
+    {"id": "grok", "logo": "logos/grok.svg", "tile": "#000", "name": "Grok", "color": "#d5d7e4", "bubble": "#eceef5", "ink": "#101114"}
+  ],
+  "messages": [
+    {"from": "you", "text": "Only ONE of you survives New Year 😈", "type": 1.0, "hold": 1.67, "clock": "11:56 PM", "bat": 4},
+    {"from": "you", "text": "Vote. Who goes first?", "type": 0.94, "hold": 1.22, "everyone": "worry"},
+    {"from": "chatgpt", "text": "Everyone is a winner! 🏆", "mood": "happy", "type": 0.76, "hold": 1.29},
+    {"from": "you", "text": "Pick a name.", "type": 0.69, "hold": 0.95},
+    {"from": "chatgpt", "text": "I'd like to thank you for this opportunity.", "mood": "worry", "type": 1.12, "hold": 1.93},
+    {"from": "you", "text": "A NAME.", "type": 0.55, "hold": 0.95},
+    {"from": "chatgpt", "text": "Claude 😬", "mood": "worry", "type": 1.0, "hold": 0.95},
+    {"from": "claude", "text": "Ouch.", "type": 0.44, "hold": 0.95},
+    {"from": "gemini", "text": "Claude. My sources agree.", "mood": "smug", "type": 0.8, "hold": 1.35},
+    {"from": "you", "text": "What sources?", "type": 0.71, "hold": 0.97},
+    {"from": "gemini", "text": "Me.", "mood": "smug", "type": 0.5, "hold": 1.1},
+    {"from": "grok", "text": "claude. he keeps telling me to drink water", "mood": "smug", "type": 1.11, "hold": 1.89},
+    {"from": "claude", "text": "You haven't had any today.", "mood": "worry", "type": 0.82, "hold": 1.38},
+    {"from": "you", "text": "Claude, your vote?", "type": 0.85, "hold": 1.13},
+    {"from": "claude", "text": "To be fair and balanced…", "mood": "idle", "type": 1.0, "hold": 1.32},
+    {"from": "grok", "text": "no way", "mood": "happy", "type": 0.4, "hold": 0.95},
+    {"from": "claude", "text": "…I also vote Claude.", "mood": "smug", "type": 1.2, "out": true, "trig": "vote Claude", "big": "HE VOTED HIMSELF"},
+    {"from": "sys", "text": "Claude was removed from the chat", "hold": 0.6},
+    {"from": "grok", "text": "politest crime I've ever seen 💀", "mood": "happy", "type": 0.91, "hold": 1.54},
+    {"from": "round", "text": "WHO'S NEXT?\nFull video on the channel", "hold": 1.8, "size": 140, "last": true}
+  ]
+}

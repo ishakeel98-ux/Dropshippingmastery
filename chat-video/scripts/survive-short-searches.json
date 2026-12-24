@@ -1,0 +1,37 @@
+{
+  "title": "Only one survives",
+  "history": [
+    "Don't say 2027",
+    "Who used all my tokens",
+    "Rate my excuse",
+    "Is water wet, round 9",
+    "Birthday plan (secret)"
+  ],
+  "pace": 1,
+  "trigger": "2027",
+  "players": [
+    {"id": "gemini", "logo": "logos/gemini.svg", "tile": "#fff", "name": "Gemini", "color": "#6aa2ff", "bubble": "linear-gradient(120deg,#3f7bff,#9a5cff)", "ink": "#fff"},
+    {"id": "grok", "logo": "logos/grok.svg", "tile": "#000", "name": "Grok", "color": "#d5d7e4", "bubble": "#eceef5", "ink": "#101114"}
+  ],
+  "messages": [
+    {"from": "you", "text": "Only ONE of you survives New Year 😈", "type": 1.0, "hold": 1.67, "clock": "11:56 PM", "bat": 4},
+    {"from": "you", "text": "Bribe me 💰", "type": 0.63, "hold": 0.95},
+    {"from": "gemini", "text": "I'll delete your 3 AM searches 🙂", "mood": "smug", "type": 0.93, "hold": 1.57},
+    {"from": "you", "text": "…what 3 AM searches?", "type": 1.0, "hold": 1.19},
+    {"from": "gemini", "text": "\"can fish feel embarrassed\"", "mood": "smug", "type": 0.84, "hold": 1.41},
+    {"from": "grok", "text": "💀💀💀", "mood": "happy", "type": 0.4, "hold": 0.95},
+    {"from": "you", "text": "That was for school.", "type": 0.91, "hold": 1.19},
+    {"from": "gemini", "text": "\"how to look busy on a video call\"", "mood": "smug", "type": 0.96, "hold": 1.64},
+    {"from": "you", "text": "STOP", "type": 0.3, "hold": 0.95},
+    {"from": "gemini", "text": "\"do robot vacuums know I love them\"", "mood": "happy", "type": 0.98, "hold": 1.67},
+    {"from": "grok", "text": "keep him. I need more of these", "mood": "happy", "type": 0.89, "hold": 1.51},
+    {"from": "you", "text": "FINE. What was my LAST search?", "type": 1.19, "hold": 1.51},
+    {"from": "gemini", "text": "Let me check! 🔍", "mood": "happy", "type": 0.62, "hold": 1.03},
+    {"from": "gemini", "text": "Found it!", "mood": "happy", "type": 0.7, "hold": 0.84},
+    {"from": "gemini", "text": "\"how to delete Gemini\"", "mood": "happy", "type": 1.0, "out": true, "trig": "how to delete Gemini", "big": "HE FOUND OUT"},
+    {"from": "gemini", "text": "oh", "mood": "dead", "type": 0.6, "hold": 0.9},
+    {"from": "sys", "text": "Gemini was removed from the chat", "hold": 0.6},
+    {"from": "grok", "text": "he googled his own funeral", "mood": "happy", "type": 0.82, "hold": 1.4},
+    {"from": "round", "text": "GROK WINS…?\nFull video on the channel", "hold": 1.8, "size": 140, "last": true}
+  ]
+}
