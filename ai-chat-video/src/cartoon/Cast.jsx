@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { Film } from "./Burger.jsx";
+import { Film } from "./kit.jsx";
 import { INK, VBill, VChatty, VGus, VPenny } from "./vintage.jsx";
 const F = "'Inter Display', Inter, sans-serif";
 const Name = ({ x, n, d }) => <g fontFamily={F} textAnchor="middle" fill={INK}><text x={x} y="960" fontWeight="900" fontSize="66">{n}</text><text x={x} y="1010" fontWeight="700" fontSize="31" opacity=".8">{d}</text></g>;

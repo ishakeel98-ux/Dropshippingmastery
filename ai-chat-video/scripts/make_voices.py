@@ -6,7 +6,9 @@ VOICES = {"chatty": "TX3LPaxmHKxFdv7VOQHJ", "penny": "pFZP5JQG7iQjIQuC4Bku", "gp
 MODEL, SET = "eleven_multilingual_v2", {"stability": 0.35, "similarity_boost": 0.8, "style": 0.45, "speed": 1.08}
 ep = sys.argv[1]; path = f"voices/{ep}.json"
 T = json.load(open(f"out/{ep}.json")); old = json.load(open(path)); os.makedirs(f"voices/{ep}", exist_ok=True)
-rows = [r for r in T["rows"] if r["who"] != "sys"]
+rows = []
+for r in T["rows"]:      # a line said twice is only voiced once
+    if r["who"] != "sys" and not any((q["who"], q["text"]) == (r["who"], r["text"]) for q in rows): rows.append(r)
 word = lambda w: re.search(r"[^\W_]", w)
 def one(i):
     r = rows[i]; toks = r["text"].split(" "); spoken, at = "", []

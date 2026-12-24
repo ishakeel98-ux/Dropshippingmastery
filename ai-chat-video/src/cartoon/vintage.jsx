@@ -60,20 +60,20 @@ const Arms = ({ m, t, c, sx = 84, sy = 128, one, k = 1 }) => [-1, 1].map((s) => 
 export const Cap = ({ tilt = -7 }) => <g transform={`rotate(${tilt}) translate(0 -108)`}><path d="M-98 6L-64 -70Q0 -52 74 -74L100 2Q0 -20 -98 6Z" fill="#fffaf0" {...S} /><path d="M-98 6L-86 -21Q0 -44 90 -25L100 2Q0 -20 -98 6Z" fill="#c93a34" {...S} strokeWidth="7" /><circle cx="6" cy="-50" r="12" fill="#e9b53c" {...S} strokeWidth="6" /></g>;
 
 // Chatty: a dented tin robot
-export const VChatty = ({ m = "neutral", t = 0, talk = 0, cap = true }) => {
+export const VChatty = ({ m = "neutral", t = 0, talk = 0, cap = true, arms }) => {
   const blink = m !== "dead" && t % 3.7 < 0.13, b = Math.sin(t * 5) * 0.016, sh = m === "panic" ? Math.sin(t * 50) * 4 : 0;
   return <g transform={`translate(${sh} 250) scale(${1 + b} ${1 - b}) translate(0 -250)`}>
     <Limb d="M-34 200Q-42 230 -40 262" c="#8d8f8c" w={18} /><Limb d="M34 200Q42 230 40 262" c="#8d8f8c" w={18} /><Shoe x={-48} y={272} s={-1} /><Shoe x={48} y={272} />
     <path d="M-66 100Q-96 160 -78 214Q0 234 78 214Q96 160 66 100Z" fill="#e07f2c" {...S} /><path d="M48 106Q74 160 58 214Q72 212 76 210Q92 158 64 104Z" fill="#a9521b" />
     <rect x="-40" y="134" width="80" height="52" rx="10" fill="#f3dfb4" {...S} strokeWidth="7" /><path d="M-15 160H15" {...L} strokeWidth="8" /><path d="M-62 200h8M54 200h8" {...L} strokeWidth="7" />
-    <Arms m={m} t={t} c="#8d8f8c" />
+    <Arms m={m} t={t} c="#8d8f8c" one={arms} />
     <g transform={`rotate(${m === "dead" ? 9 : m === "smug" ? -5 : Math.sin(t * 2.5) * 1.5})`}>
       {!cap && <g><path d="M0 -112Q-18 -124 0 -132Q18 -140 0 -150" {...L} /><circle cy="-164" r="16" fill={m === "panic" ? "#c93a34" : "#f4d35e"} {...S} /></g>}
       <path d="M-112 -28H-134Q-144 0 -134 30H-112M112 -28H134Q144 0 134 30H112" fill="#8d8f8c" {...S} />
       <path d="M-104 -96Q0 -122 104 -96Q122 -88 120 -60L112 74Q110 96 88 100Q0 114 -88 100Q-110 96 -112 74L-120 -60Q-122 -88 -104 -96Z" fill="#ee9436" {...S} strokeWidth="10" />
       <path d="M92 -92Q112 -86 111 -60L104 72Q102 90 82 94Q94 0 92 -92Z" fill="#b85f20" /><path d="M-98 -58Q-100 -80 -80 -84" {...L} stroke="#ffd9a0" strokeWidth="9" />
       <path d="M-84 -70Q0 -88 84 -70Q92 0 80 76Q0 92 -80 76Q-92 0 -84 -70Z" fill="#f7e6bd" {...S} strokeWidth="7" />
-      {cap && <Cap />}
+      {cap === true ? <Cap /> : cap}
       <g transform="translate(0 -20) scale(.88)"><VEyes m={m} t={t} blink={blink} lid="#e0bf86" /></g>
       <VMouth m={m} talk={talk} y={40} w={50} />
       {m === "panic" && <Drops t={t} />}{m === "sad" && <Drops t={t} sad />}

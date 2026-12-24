@@ -44,6 +44,8 @@ S = {
   "cricket": (seq(*[(i * .055, tone(4300, .04, 30)) for i in range(4)]), .10),
   "kaching": (seq((0, noise(.05, 50)), (.08, tone(1568, .7, 6)), (.08, tone(2349, .7, 7)), (.14, tone(3136, .6, 8))), .13),
   "slam": (seq((0, tone(lambda t: 90 + 200 * np.exp(-40 * t), .3, 14)), (0, noise(.09, 45, 3)), (.05, .5 * tone(2093, .8, 5))), .40),
+  "screech": (tone(lambda t: 1500 + 260 * np.sin(2 * np.pi * 27 * t) - 500 * t, .42, 4, "sq") + .8 * noise(.42, 6, 2), .10),
+  "plane": (whoosh(2.4) + .25 * tone(lambda t: 330 - 60 * t, 2.4, .6, "tri"), .55),
   "rewind": (seq((0, whoosh(.8)), (0, .12 * tone(lambda t: 300 + 1500 * np.abs(np.sin(t * 16)), .8, 1))), .5),
 }
 spoken = []
@@ -53,6 +55,8 @@ for e in T["sfx"]:
     elif s == "say":
         x = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", e["file"], "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout, "<f4").astype(float)
         loud = np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)); put(fx, x, e["t"], .17 / loud); spoken.append((e["t"], e["t"] + e["d"]))
+    elif s == "engine":
+        t = tt(e["d"]); x = lp(np.sin(2 * np.pi * 62 * t) * (.55 + .45 * np.sign(np.sin(2 * np.pi * 13 * t))), 40) * np.minimum(1, np.minimum(t, e["d"] - t) / .08); put(fx, x, e["t"], .16)
     elif s == "voice":           # robot babble: a couple of syllables per word
         base = e["f"]
         for j in range(min(2, 1 + e["i"] // 5)):

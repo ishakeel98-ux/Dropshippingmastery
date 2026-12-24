@@ -1,15 +1,12 @@
 import React from "react";
-import { AbsoluteFill, Audio, Img, staticFile, useCurrentFrame, interpolate, spring, Easing } from "remotion";
+import { AbsoluteFill, Audio, staticFile, useCurrentFrame, Easing } from "remotion";
+import { Caption, Debt, Film, FONT, FPS, mix, pop, talkIn } from "./kit.jsx";
 import * as P from "./cast.jsx";
 import { INK, Ink, VBill, VChatty, VGus, VPenny } from "./vintage.jsx";
 import { build } from "./burger.js";
 import voices from "../voices/burger.js";
 export const T = build(voices);
-const { M } = T, FPS = 30, FONT = "'Inter Display', Inter, sans-serif", X = { extrapolateLeft: "clamp", extrapolateRight: "clamp" };
-const COL = { chatty: "#ffb547", gus: "#a9d67f", penny: "#cdb0f2", bill: "#f2d07c" };
-const mix = (t, a, b, from, to, easing = Easing.inOut(Easing.cubic)) => interpolate(t, [a, b], [from, to], { ...X, easing });
-const pop = (t, at, damping = 11) => (t < at ? 0 : spring({ frame: (t - at) * FPS, fps: FPS, config: { damping, stiffness: 190, mass: 0.7 } }));
-const talk = (who, t) => (T.rows.some((r) => r.who === who && t >= r.t && t < r.end - 0.05) ? Math.abs(Math.sin(t * 17)) * 0.8 + 0.2 : 0);
+const { M } = T, talk = talkIn(T.rows);
 
 const inked = (C) => (p) => <Ink><C {...p} /></Ink>, [Plate, Dome, Onion, Bun, Pan] = [P.Plate, P.Dome, P.Onion, P.Bun, P.Pan].map(inked);
 // Camera cuts: [from, centre x, centre y, zoom]. Each shot pushes in slowly.
@@ -117,26 +114,7 @@ const Stage = ({ t, menu }) => {
   );
 };
 
-const Debt = ({ t }) => {
-  const hit = t > M.debt, n = Math.round(mix(t, M.debt, M.debt + 0.55, 37, 87)), k = hit ? Math.max(0, 1 - (t - M.debt) / 0.9) : 0;
-  return <div style={{ position: "absolute", top: 180, width: "100%", display: "flex", justifyContent: "center" }}>
-    <div style={{ background: "#1a1210", border: `7px solid ${hit ? "#e2503f" : "#f1e2b8"}`, borderRadius: 34, padding: "8px 36px 14px", color: "#fff", fontWeight: 900, fontSize: 58, letterSpacing: -1, wordSpacing: 8, transform: `translateX(${Math.sin(t * 80) * k * 12}px) scale(${1 + k * 0.4})`, transformOrigin: "50% 0" }}>CHATTY'S DEBT <span style={{ color: "#e2503f", fontVariantNumeric: "tabular-nums" }}>${n}</span></div>
-  </div>;
-};
-const Caption = ({ t }) => {
-  const r = T.rows.find((r) => t >= r.t - 0.03 && t < r.end + 0.22); if (!r) return null;
-  const shown = r.at.filter((x) => x <= t + 0.03).length;
-  return <div style={{ position: "absolute", left: 70, right: 130, top: 1290, height: 230, display: "flex", alignItems: "center", justifyContent: "center" }}>
-    <div style={{ textAlign: "center", fontWeight: 900, fontSize: 84, lineHeight: 1.12, letterSpacing: -2, wordSpacing: 10, color: "#fff", WebkitTextStroke: "20px #1a1210", paintOrder: "stroke fill" }}>
-      {r.text.split(" ").map((w, i) => <span key={i} style={{ color: i === shown - 1 ? COL[r.who] : "#fff", opacity: i < shown ? 1 : 0 }}>{w} </span>)}
-    </div>
-  </div>;
-};
 
-export const Film = ({ f, wide }) => <>
-  <Img src={staticFile("grain.png")} style={{ position: "absolute", left: -((f >> 1) * 37 % 150), top: -((f >> 1) * 61 % 150), mixBlendMode: "multiply", width: wide ? 2100 : 1240 }} />
-  <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, #0000 55%, #2a140a88 115%)" }} />
-</>;
 export const Burger = () => {
   const f = useCurrentFrame(), t = f / FPS, d = Math.floor(f / 2) * 2 / FPS; // drawings change every 2 frames, like hand animation
   const i = SHOTS.reduce((a, s, j) => (t >= s[0] ? j : a), 0), [from, x, y, z0] = SHOTS[i], z = z0 * (1 + Math.min(0.09, (t - from) * (t > M.think && t < M.large ? 0.09 : 0.025)));
@@ -147,7 +125,7 @@ export const Burger = () => {
         {t >= M.kitchen && t < M.back ? <Kitchen t={d} /> : <g transform={`translate(${540 + shake} 900) scale(${z}) translate(${-x} ${-y})`}><Stage t={d} menu={z0 === 1} /></g>}
       </svg>
       <Film f={f} />
-      <Debt t={t} /><Caption t={t} />
+      <Debt t={t} at={M.debt} from={37} to={87} /><Caption t={t} rows={T.rows} />
       <Audio src={staticFile("burger.wav")} />
     </AbsoluteFill>
   );

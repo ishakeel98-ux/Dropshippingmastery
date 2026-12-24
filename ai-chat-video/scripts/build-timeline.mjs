@@ -6,9 +6,10 @@ const want = process.argv.slice(2).filter((a) => a[0] !== "-");
 fs.mkdirSync("out", { recursive: true });
 const m = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 import * as burger from "../src/cartoon/burger.js";
-if (!want.length || want.includes("burger")) {
-  const v = fs.existsSync("voices/burger.json") ? JSON.parse(fs.readFileSync("voices/burger.json")) : {}, T = burger.build(v);
-  fs.writeFileSync("out/burger.json", JSON.stringify(T)); console.log("burger length", T.dur.toFixed(1), "s");
+import * as taxi from "../src/cartoon/taxi.js";
+for (const c of [burger, taxi].filter((c) => !want.length || want.includes(c.id))) {
+  const f = `voices/${c.id}.json`, T = c.build(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)) : {});
+  fs.writeFileSync(`out/${c.id}.json`, JSON.stringify(T)); console.log(`${c.id} length`, T.dur.toFixed(1), "s");
 }
 for (const ep of episodes.filter((e) => !want.length || want.includes(e.id))) {
   const T = build(ep);
