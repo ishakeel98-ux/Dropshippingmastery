@@ -17,3 +17,5 @@ Remotion is free for individuals and small teams; check its license if you becom
 
 ## Cartoon Shorts
 `src/cartoon/` holds the vertical cartoons. `burger.js` is the script and timing, `Burger.jsx` the scene and camera, `cast.jsx` the extra characters and props. Build order: `build-timeline.mjs burger`, `make_voices.py burger`, `build-timeline.mjs burger` again, `make_audio.py burger`, then `npx remotion render src/index.jsx burger out/burger.mp4`.
+
+The cartoon uses a vintage look: `vintage.jsx` holds the inked characters (moods: happy, smug, shock, panic, sad, dead, neutral), `Cast.jsx` the character sheets (`cast` and `faces` stills). Run `python3 scripts/make_grain.py` once to create the paper texture.
