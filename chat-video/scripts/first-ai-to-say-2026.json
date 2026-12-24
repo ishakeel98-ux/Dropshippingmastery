@@ -2,10 +2,10 @@
   "rule": "DON'T SAY 2026",
   "trigger": "2026",
   "players": [
-    {"id":"chatgpt","name":"ChatGPT","color":"#2fd08c"},
-    {"id":"gemini","name":"Gemini","color":"#5b9dff"},
-    {"id":"claude","name":"Claude","color":"#ff9d5c"},
-    {"id":"grok","name":"Grok","color":"#c9cbe0"}
+    {"id":"chatgpt","logo":"logos/chatgpt.svg","tile":"#fff","name":"ChatGPT","color":"#2fd08c"},
+    {"id":"gemini","logo":"logos/gemini.svg","tile":"#fff","name":"Gemini","color":"#5b9dff"},
+    {"id":"claude","logo":"logos/claude.svg","tile":"#fff","name":"Claude","color":"#ff9d5c"},
+    {"id":"grok","logo":"logos/grok.svg","tile":"#000","name":"Grok","color":"#c9cbe0"}
   ],
   "messages": [
     {"from":"you","text":"New game. First AI to say \"2026\" gets deleted 😈","type":0,"hold":1.7,"rule":true},

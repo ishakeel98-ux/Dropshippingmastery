@@ -1,7 +1,7 @@
 // usage: node render.js scripts/<name>.json [wide|short]   (add "still 5,12" to only save test frames)
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{execFileSync}=require('child_process');
 (async()=>{const[,,file,shape='wide',mode,at]=process.argv,FPS=30,N=4,name=path.basename(file,'.json')+'-'+shape,out=path.join(__dirname,'out'),dir=path.join(out,name+'-frames');
-fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true});const S=JSON.parse(fs.readFileSync(file)),b=await chromium.launch();
+fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true});const S=JSON.parse(fs.readFileSync(file)),b=await chromium.launch();for(const p of S.players)p.src='data:image/svg+xml;base64,'+fs.readFileSync(path.join(__dirname,p.logo)).toString('base64');
 const viewport=shape=='short'?{width:1080,height:1920}:{width:1920,height:1080};let info;
 const pages=await Promise.all([...Array(N)].map(async()=>{const p=await b.newPage({viewport});p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto('file://'+path.join(__dirname,'template.html'));info=await p.evaluate(s=>init(s),S);return p}));
 const shot=async(p,t,f)=>{await p.evaluate(t=>seek(t),t);await p.screenshot({path:f,type:'jpeg',quality:93})};
