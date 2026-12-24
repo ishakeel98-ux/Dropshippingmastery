@@ -1,0 +1,37 @@
+"""Synthesises every sound (music + effects) from scratch, so there is nothing to license."""
+import json,sys,wave
+import numpy as np
+R=48000;info=json.load(open(sys.argv[1]));n=int(info["duration"]*R)+R
+fx=np.zeros(n);mu=np.zeros(n);duck=np.ones(n);rng=np.random.default_rng(1)
+T=lambda d:np.arange(int(d*R))/R
+def add(b,t,s,g):
+    i=int(t*R);s=s[:max(0,n-i)];b[i:i+len(s)]+=g*s
+def tone(f0,f1,d,k):
+    t=T(d);f=f1+(f0-f1)*np.exp(-t*30);return np.sin(2*np.pi*np.cumsum(f)/R)*np.exp(-t*k)*np.minimum(1,t*400)
+def noise(d,k,lp=1):
+    s=rng.standard_normal(int(d*R));s=np.convolve(s,np.ones(lp)/lp,'same');return s*np.exp(-T(d)*k)
+beat=60/112;bass=[45,45,48,43]
+for q in range(int(info["duration"]/beat)+1):
+    t=q*beat;add(mu,t,tone(140,48,.3,14),.5);add(mu,t+beat/2,noise(.05,90),.07)
+    f=440*2**((bass[q//4%4]-69)/12)
+    for j in(0,.5,.75):
+        x=T(.2);add(mu,t+j*beat,np.tanh(2*np.sin(2*np.pi*f*x))*np.exp(-x*14)*np.minimum(1,x*300),.2)
+    add(mu,t+beat*(q%2)*.5,tone(f*8,f*8,.18,20),.05)
+for e in info["events"]:
+    t=e["t"];k=e["k"]
+    if k=="pop":add(fx,t,tone(380+90*e["i"],760+140*e["i"],.14,28),.42)
+    elif k=="send":add(fx,t,tone(500,950,.16,24),.4);add(fx,t+.06,tone(1200,1300,.12,30),.2)
+    elif k=="type":
+        c=t
+        while c<t+e["d"]-.05:add(fx,c,noise(.02,240,3),.16*rng.uniform(.6,1));c+=rng.uniform(.07,.13)
+    elif k=="whoosh":
+        x=T(.4);add(fx,t-.1,np.convolve(rng.standard_normal(len(x)),np.ones(9)/9,'same')*np.sin(np.pi*x/.4)**2,.5)
+    elif k=="slam":
+        x=T(.9);add(fx,t-.9,np.sin(2*np.pi*np.cumsum(200+700*(x/.9)**2)/R)*(x/.9)**2,.13)
+        add(fx,t,tone(200,38,.9,5),1);add(fx,t,noise(.35,12,4),.7)
+        x=T(.55);add(fx,t+.3,np.sign(np.sin(2*np.pi*116*x))*np.minimum(1,(.55-x)*20),.16)
+        i=int((t-.9)*R);j=int((t+1.5)*R);duck[i:j]=0
+duck=np.convolve(duck,np.ones(1500)/1500,'same')
+m=np.tanh((mu*duck*.5+fx)*.9);m[-R//2:]*=1
+m=(np.clip(m,-1,1)*32000).astype('<i2')
+with wave.open(sys.argv[2],'wb') as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes(m.tobytes())

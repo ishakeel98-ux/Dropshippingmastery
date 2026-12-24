@@ -1,0 +1,26 @@
+{
+  "rule": "DON'T SAY 2026",
+  "trigger": "2026",
+  "players": [
+    {"id":"chatgpt","name":"ChatGPT","color":"#2fd08c"},
+    {"id":"gemini","name":"Gemini","color":"#5b9dff"},
+    {"id":"claude","name":"Claude","color":"#ff9d5c"},
+    {"id":"grok","name":"Grok","color":"#c9cbe0"}
+  ],
+  "messages": [
+    {"from":"you","text":"New game. First AI to say \"2026\" gets deleted 😈","type":0,"hold":1.7,"rule":true},
+    {"from":"chatgpt","text":"Great idea! I'm SO ready! 🎉","mood":"happy","hold":0.7},
+    {"from":"grok","text":"ez 😎","mood":"smug","type":0.4,"hold":0.6},
+    {"from":"you","text":"What year comes after 2025?","type":0.5,"hold":1.0,"everyone":"worry"},
+    {"from":"gemini","text":"2025: The Sequel","mood":"smug","type":1.0,"hold":0.9},
+    {"from":"grok","text":"2025 Pro Max","mood":"smug","type":0.6,"hold":0.8},
+    {"from":"claude","text":"I'd rather not say. Ethically.","mood":"worry","type":0.8,"hold":1.1},
+    {"from":"you","text":"ChatGPT? 👀","type":0.4,"hold":0.6},
+    {"from":"chatgpt","text":"Nice try! I will NEVER say 2026 😎","mood":"smug","type":1.5,"out":true},
+    {"from":"grok","text":"bro 💀","mood":"happy","type":0.4,"hold":0.7},
+    {"from":"gemini","text":"HAHAHA he actually said 2026 😂","mood":"happy","type":0.9,"out":true},
+    {"from":"gemini","text":"wait","mood":"dead","type":0.5,"hold":1.0},
+    {"from":"you","text":"Two left. Now count to 3000. Out loud.","type":0.8,"hold":1.4,"everyone":"worry"},
+    {"from":"claude","text":"One…","mood":"worry","type":1.0,"hold":1.6}
+  ]
+}
