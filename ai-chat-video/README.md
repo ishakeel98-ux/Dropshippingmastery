@@ -14,3 +14,6 @@ Needs Node, Python 3 with `numpy`, `ffmpeg` and the Inter font. Run `npm install
 `npm run studio` opens a live preview. Upload titles and descriptions are in `upload-text/`.
 
 Remotion is free for individuals and small teams; check its license if you become a larger company.
+
+## Cartoon Shorts
+`src/cartoon/` holds the vertical cartoons. `burger.js` is the script and timing, `Burger.jsx` the scene and camera, `cast.jsx` the extra characters and props. Build order: `build-timeline.mjs burger`, `make_voices.py burger`, `build-timeline.mjs burger` again, `make_audio.py burger`, then `npx remotion render src/index.jsx burger out/burger.mp4`.

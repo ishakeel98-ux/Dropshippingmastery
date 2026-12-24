@@ -3,6 +3,7 @@ import { registerRoot, Composition, Still, AbsoluteFill, Audio, staticFile, useC
 import { build, FPS } from "./timeline.js";
 import { episodes } from "./episodes/index.js";
 import { BOTS } from "./bots.jsx";
+import { Burger, T as burger } from "./cartoon/Burger.jsx";
 
 // Set at the start of every render, before any child reads them
 let T, EP;
@@ -209,4 +210,5 @@ registerRoot(() => <>
     <Composition id={id} component={Episode} defaultProps={{ id }} durationInFrames={LINES[id].frames} fps={FPS} width={1920} height={1080} />
     <Still id={`${id}-thumb`} component={Thumb} defaultProps={{ id }} width={1280} height={720} />
   </React.Fragment>)}
+  <Composition id="burger" component={Burger} durationInFrames={burger.frames} fps={FPS} width={1080} height={1920} />
 </>);

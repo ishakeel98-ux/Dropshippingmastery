@@ -12,7 +12,7 @@ const Eye = ({ x, y, r = 25, look = 0, lid = 0, blink }) => (
 );
 const X = ({ x, y }) => <path d={`M${x - 17} ${y - 17}l34 34M${x + 17} ${y - 17}l-34 34`} stroke="#fff" strokeWidth="10" strokeLinecap="round" />;
 
-const Mouth = ({ m, talk, y = 0, c = "#fff" }) => {
+export const Mouth = ({ m, talk, y = 0, c = "#fff" }) => {
   if (talk > 0.05) return <ellipse cx="0" cy={y} rx={22 - talk * 4} ry={5 + talk * 17} fill={c} />;
   const s = { fill: "none", stroke: c, strokeWidth: 9, strokeLinecap: "round" };
   if (m === "happy") return <path d={`M-32 ${y - 7}Q0 ${y + 32} 32 ${y - 7}Z`} fill={c} />;
@@ -22,7 +22,7 @@ const Mouth = ({ m, talk, y = 0, c = "#fff" }) => {
   if (m === "sad" || m === "dead") return <path d={`M-26 ${y + 12}Q0 ${y - 14} 26 ${y + 12}`} {...s} />;
   return <path d={`M-22 ${y}h44`} {...s} />;
 };
-const Eyes = ({ m, blink, t, dx = 47, y = 0 }) => {
+export const Eyes = ({ m, blink, t, dx = 47, y = 0 }) => {
   if (m === "dead") return <><X x={-dx} y={y} /><X x={dx} y={y} /></>;
   if (m === "happy") return [-dx, dx].map((x) => <path key={x} d={`M${x - 22} ${y + 9}Q${x} ${y - 28} ${x + 22} ${y + 9}`} fill="none" stroke="#fff" strokeWidth="11" strokeLinecap="round" />);
   const p = { shock: { r: 31 }, panic: { r: 30, look: Math.sin(t * 9) }, smug: { lid: 0.42, look: 0.7 }, sad: { lid: 0.22 }, neutral: {} }[m] || {};
@@ -37,7 +37,7 @@ const Sweat = ({ t }) => [0, 0.5].map((o) => {
   return <ellipse key={o} cx={o ? 118 : -118} cy={-55 + p * 75} rx="8" ry="13" fill="#6fd0ff" opacity={1 - p} />;
 });
 
-export const Chatty = ({ m = "neutral", t = 0, talk = 0, size = 400, head = false }) => {
+export const Chatty = ({ m = "neutral", t = 0, talk = 0, size = 400, head = false, extra }) => {
   const blink = m !== "dead" && t % 3.7 < 0.12;
   const bob = head ? 0 : Math.sin(t * 2.4) * 5;
   const shake = m === "panic" ? Math.sin(t * 55) * 4 : 0;
@@ -59,6 +59,7 @@ export const Chatty = ({ m = "neutral", t = 0, talk = 0, size = 400, head = fals
           <circle cx="0" cy="-150" r="15" fill={m === "dead" ? "#5c546f" : m === "panic" ? "#ff4d5e" : "#fff1b8"} />
           <rect x="-134" y="-32" width="24" height="62" rx="11" fill="#d97a12" /><rect x="110" y="-32" width="24" height="62" rx="11" fill="#d97a12" />
           <rect x="-118" y="-114" width="236" height="218" rx="62" fill="#ffb02e" />
+          {extra}
           <path d="M-80 -92Q0 -108 80 -92" stroke="#ffd685" strokeWidth="9" fill="none" strokeLinecap="round" />
           <rect x="-94" y="-74" width="188" height="152" rx="42" fill="#272138" />
           <g transform="translate(0 -17)"><Eyes m={m} blink={blink} t={t} /></g>

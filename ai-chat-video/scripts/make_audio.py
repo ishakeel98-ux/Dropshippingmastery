@@ -35,6 +35,15 @@ S = {
   "join": (seq((0, tone(523, .3, 9, "tri")), (.12, tone(784, .4, 8, "tri"))), .26),
   "leave": (seq((0, tone(523, .3, 9, "tri")), (.14, tone(349, .5, 7, "tri"))), .26),
   "clock": (seq((0, tone(1900, .05, 70)), (.42, tone(1400, .05, 70))), .24),
+  "ding": (seq((0, tone(2093, .7, 6)), (0, .4 * tone(4186, .5, 9))), .16),
+  "step": (tone(lambda t: 120 + 160 * np.exp(-40 * t), .12, 28), .30),
+  "thud": (seq((0, tone(lambda t: 60 + 120 * np.exp(-30 * t), .35, 11)), (0, noise(.1, 40, 5))), .42),
+  "clang": (sum(tone(f, .6, k) for f, k in ((830, 8), (1370, 10), (2210, 12), (3110, 16))), .09),
+  "boing": (tone(lambda t: 190 + 260 * t + 70 * np.sin(2 * np.pi * 13 * t), .5, 5, "tri"), .26),
+  "lift": (tone(lambda t: 500 + 1500 * t, .4, 3), .14),
+  "cricket": (seq(*[(i * .055, tone(4300, .04, 30)) for i in range(4)]), .10),
+  "kaching": (seq((0, noise(.05, 50)), (.08, tone(1568, .7, 6)), (.08, tone(2349, .7, 7)), (.14, tone(3136, .6, 8))), .13),
+  "slam": (seq((0, tone(lambda t: 90 + 200 * np.exp(-40 * t), .3, 14)), (0, noise(.09, 45, 3)), (.05, .5 * tone(2093, .8, 5))), .40),
   "rewind": (seq((0, whoosh(.8)), (0, .12 * tone(lambda t: 300 + 1500 * np.abs(np.sin(t * 16)), .8, 1))), .5),
 }
 spoken = []
@@ -79,7 +88,8 @@ def duck(a, b, lvl):
     i, j = int(max(0, a) * SR), int(min(b, T["dur"]) * SR); g[i:j] = np.minimum(g[i:j], lvl)
 for o in T["overlays"]:
     if o["k"] in ("stamp", "replay", "reveal"): duck(o["t"], o["t"] + o["dur"] - .2, 0)
-c = T["countAt"]; duck(c[0]["t"] - .7, c[-1]["t"] + .85, 0)
+c = T["countAt"]
+if c: duck(c[0]["t"] - .7, c[-1]["t"] + .85, 0)
 for r in T["rows"]:
     if r["text"] == "You left the chat": duck(r["start"], end, 0)
 for a, b in T["quiet"]: duck(a, b, 0)

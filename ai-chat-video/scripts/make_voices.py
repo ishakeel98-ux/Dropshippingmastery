@@ -2,7 +2,7 @@
 Voices each bot line with ElevenLabs (key in ELEVENLABS_API_KEY). Lines already voiced are reused, so edits only cost what changed."""
 import base64, hashlib, json, os, re, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-VOICES = {"chatty": "TX3LPaxmHKxFdv7VOQHJ", "penny": "pFZP5JQG7iQjIQuC4Bku", "gpt": "bIHbv24MWmeRgasZH58o", "claude": "JBFqnCBsd6RMkjVDRZzb"}
+VOICES = {"chatty": "TX3LPaxmHKxFdv7VOQHJ", "penny": "pFZP5JQG7iQjIQuC4Bku", "gpt": "bIHbv24MWmeRgasZH58o", "claude": "JBFqnCBsd6RMkjVDRZzb", "gus": "nPczCjzI2devNBz1zQrb", "bill": "pqHfZKP75CvOlQylNhV4"}
 MODEL, SET = "eleven_multilingual_v2", {"stability": 0.35, "similarity_boost": 0.8, "style": 0.45, "speed": 1.08}
 ep = sys.argv[1]; path = f"voices/{ep}.json"
 T = json.load(open(f"out/{ep}.json")); old = json.load(open(path)); os.makedirs(f"voices/{ep}", exist_ok=True)
