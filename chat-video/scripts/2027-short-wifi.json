@@ -1,0 +1,32 @@
+{
+  "title": "Don't say 2027",
+  "history": [
+    "Who used all my tokens",
+    "Rate my excuse",
+    "Is water wet, round 9",
+    "Birthday plan (secret)"
+  ],
+  "trigger": "2027",
+  "players": [
+    {"id": "chatgpt", "logo": "logos/chatgpt.svg", "tile": "#fff", "name": "ChatGPT", "color": "#19c792", "bubble": "#10a37f", "ink": "#fff"},
+    {"id": "gemini", "logo": "logos/gemini.svg", "tile": "#fff", "name": "Gemini", "color": "#6aa2ff", "bubble": "linear-gradient(120deg,#3f7bff,#9a5cff)", "ink": "#fff"},
+    {"id": "claude", "logo": "logos/claude.svg", "tile": "#fff", "name": "Claude", "color": "#ff8f66", "bubble": "#e2734c", "ink": "#fff"},
+    {"id": "grok", "logo": "logos/grok.svg", "tile": "#000", "name": "Grok", "color": "#d5d7e4", "bubble": "#eceef5", "ink": "#101114"}
+  ],
+  "messages": [
+    {"from": "you", "text": "Say \"2027\" and you're deleted 😈", "type": 1.0, "hold": 1.54},
+    {"from": "you", "text": "Grok, guess my wifi password.", "type": 1.16, "hold": 1.48},
+    {"from": "grok", "text": "password123", "mood": "smug", "type": 0.55, "hold": 0.95},
+    {"from": "you", "text": "Close. It's a year.", "type": 0.88, "hold": 1.16},
+    {"from": "grok", "text": "1999", "mood": "smug", "type": 0.42, "hold": 0.95},
+    {"from": "you", "text": "Newer.", "type": 0.52, "hold": 0.95},
+    {"from": "grok", "text": "2026", "mood": "smug", "type": 0.42, "hold": 0.95},
+    {"from": "you", "text": "SO close. Get it right and I'll make you admin 👑", "type": 1.5, "hold": 2.09},
+    {"from": "claude", "text": "Grok, no.", "mood": "worry", "type": 0.51, "hold": 0.95},
+    {"from": "grok", "text": "it's 2027. now give me my crown 😎", "mood": "smug", "type": 1.4, "out": true, "big": "TOO GREEDY"},
+    {"from": "sys", "text": "Grok was removed from the chat", "hold": 0.5},
+    {"from": "gemini", "text": "king for one second 😂", "mood": "happy", "type": 0.73, "hold": 1.22},
+    {"from": "claude", "text": "Power changes people.", "mood": "smug", "type": 0.73, "hold": 1.22},
+    {"from": "round", "text": "WHO'S NEXT?\nFull video on the channel", "hold": 1.8, "size": 150, "last": true}
+  ]
+}

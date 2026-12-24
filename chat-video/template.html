@@ -32,7 +32,7 @@ svg.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;st
 #kb{flex:none;background:#101114;display:flex;flex-direction:column;gap:14px;padding:18px 10px}#kb div{display:flex;gap:10px;justify-content:center}#kb i{font-style:normal;flex:0 1 96px;height:86px;border-radius:12px;background:#2f3138;display:flex;align-items:center;justify-content:center;font-size:40px}
 #flash{position:absolute;inset:0;background:#ff2f55}
 #big{position:absolute;left:0;right:0;top:13%;text-align:center;font-weight:900;color:#fff;-webkit-text-stroke:.14em #0f1013;paint-order:stroke fill;line-height:1}
-</style></head><body><div id="stage"></div><div id="flash"></div><div id="big"></div>
+#round{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;font-weight:900;color:#fff;line-height:1.05;letter-spacing:-.02em;white-space:pre-line;background:radial-gradient(circle,#7a3df0ee,#1b0f3bf5 75%)}</style></head><body><div id="stage"></div><div id="flash"></div><div id="big"></div><div id="round"></div>
 <script>
 const $=s=>document.querySelector(s),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-(1-cl(x))**3,back=x=>{x=cl(x)-1;return 1+2*x*x*x+1*x*x};
 const EMO={happy:'😂',smug:'😎',worry:'😰',dead:'💀'},ic=d=>`<svg class="i" viewBox="0 0 24 24"><path d="${d}"/></svg>`;
@@ -49,41 +49,44 @@ window.init=async s=>{S=s;await document.fonts.ready;V=innerHeight>innerWidth;
  <div id="comp" style="margin:0 ${V?24:pad}px;padding:${V?'20px 24px':'18px 22px'};font-size:${V?44:38}px">${ic(I.plus)}<div id="txt"><span id="tx"></span><span id="cur"></span><span id="ph">Message the group</span></div>${ic(I.mic)}<div id="send" style="width:${V?72:62}px;height:${V?72:62}px">${ic(I.up)}</div></div>
  <div id="note" style="font-size:${V?25:19}px;padding:${V?'14px':'12px 0 16px'}">Scripted comedy. These are not real AI replies.</div>${V?`<div id="kb">${kb}</div>`:''}</div>${V?'':mem}`;
  $('#big').style.fontSize=(V?165:220)+'px';
- S.players.forEach((p,i)=>{const d=document.querySelectorAll('.p')[i];P[p.id]={...p,i,el:d,logo:d.querySelector('.av'),emo:d.querySelector('.em'),st:d.querySelector('small'),dead:1e9}});
+ S.players.forEach((p,i)=>{const d=document.querySelectorAll('.p')[i];P[p.id]={...p,i,el:d,logo:d.querySelector('.av'),emo:d.querySelector('.em'),st:d.querySelector('small'),nm:d.querySelector('b'),log:[{t:-1,dead:false,name:p.name}]}});
  let t=0,y=0;
- for(const m of S.messages){const you=m.from=='you',sys=m.from=='sys',p=P[m.from],r=document.createElement('div');r.className='row'+(you?' you':sys?' sys':'');r.style.left=r.style.right=pad+'px';
-  r.innerHTML=sys?`<div class="b" style="background:none;padding:0;box-shadow:none"></div>`:you?`<div class="col" style="max-width:88%"><div class="b"></div></div>`:av(p)+`<div class="col"><div class="who" style="color:${p.color}">${p.name}</div><div class="b" style="background:${p.bubble};color:${p.ink};box-shadow:0 0 .7em ${p.color}aa,0 0 .12em #fff8"></div><div class="dots" style="background:${p.bubble};color:${p.ink}"><i></i><i></i><i></i></div></div>`;
-  const b=r.querySelector('.b');if(m.out){const[a,z]=m.text.split(S.trigger);b.append(a);const k=document.createElement('span');k.className='trig';k.textContent=S.trigger;b.append(k,z);m.k=k}else b.textContent=m.text;
+ for(const m of S.messages){if(m.from=='round'){m.r=null;m.ts=m.at=m.push=t;m.end=t+(m.hold??1.5);m.h=0;m.y=y;t=m.end;events.push({k:'round',t:m.at});K.push({t:m.at,d:.2,z:1,x:innerWidth/2,y:innerHeight/2});M.push(m);continue}
+  const you=m.from=='you',sys=m.from=='sys',p=P[m.from],nm=p&&p.log.at(-1).name,r=document.createElement('div');r.className='row'+(you?' you':sys?' sys':'');r.style.left=r.style.right=pad+'px';
+  r.innerHTML=sys?`<div class="b" style="background:none;padding:0;box-shadow:none"></div>`:you?`<div class="col" style="max-width:88%"><div class="b"></div></div>`:av(p)+`<div class="col"><div class="who" style="color:${p.color}">${nm}</div><div class="b" style="background:${p.bubble};color:${p.ink};box-shadow:0 0 .7em ${p.color}aa,0 0 .12em #fff8"></div><div class="dots" style="background:${p.bubble};color:${p.ink}"><i></i><i></i><i></i></div></div>`;
+  const b=r.querySelector('.b');if(m.out){const q=m.text.indexOf(S.trigger),a=m.text.slice(0,q),z=m.text.slice(q+S.trigger.length);b.append(a);const k=document.createElement('span');k.className='trig';k.textContent=S.trigger;b.append(k,z);m.k=k}else b.textContent=m.text;
   $('#chat').append(r);const g=document.createRange();g.selectNodeContents(b);const w=g.getBoundingClientRect().width,cs=getComputedStyle(b);if(!sys&&b.offsetHeight>parseFloat(cs.fontSize)*2.6)b.style.width=Math.ceil(w+2*parseFloat(cs.paddingLeft)+3)+'px';
   m.r=r;m.b=b;m.d=r.querySelector('.dots');m.you=you;m.h=r.offsetHeight+(V?32:28);m.y=y;y+=m.h;
-  m.ts=t;m.at=t+(m.type??(sys?0:.6));m.push=you||sys?m.at:m.ts;m.end=m.at+(m.out?2.6:(m.hold??1));t=m.end;
+  m.ts=t;m.at=t+(m.type??(sys?0:.6));m.push=you||sys?m.at:m.ts;m.end=m.at+(m.out?2.6:(m.hold??1)*(S.pace||1));t=m.end;if(m.join)P[m.join].log.push({t:m.at,dead:false,name:m.as}),events.push({k:'send',t:m.at});if(m.kick)S.kick=m.at;
   if(m.at>m.ts)events.push({k:'type',t:m.ts,d:m.at-m.ts});if(!sys)events.push({k:you?'send':'pop',t:m.at,i:p?.i??0});
   {const br=b.getBoundingClientRect(),rr=r.getBoundingClientRect(),cr=$('#chat').getBoundingClientRect(),co=$('#comp').getBoundingClientRect(),W=innerWidth,
    x0=you?br.left:rr.left,x1=you?br.right:br.right,fx=(x0+x1)/2,fy=cr.bottom-m.h+(br.top-rr.top)+br.height/2,fit=q=>Math.max(1,Math.min(q,W*.92/(x1-x0))),k=(t,d,z,x,y,e)=>K.push({t,d,z,x,y,e});
    if(sys){if(m.at>0)k(m.at,.4,1,W/2,innerHeight/2)}else{
     if(you&&m.at>m.ts)k(m.ts,.35,V?1:1.45,co.left+co.width*.42,co.top+co.height/2);else if(!you)k(m.ts,.35,V?1.06:1.12,rr.left+W*.2,fy);
-    k(m.at,.28,fit(V?1.32:1.6),fx,fy,'back');
+    k(m.at,.28,fit(V?[1.32,1.16,1.25][M.length%3]:[1.6,1.3,1.45][M.length%3]),fx,fy,'back');
     if(m.out){k(m.at+.3,.62,fit(V?1.4:1.8),fx,fy);k(m.at+.95,.1,fit(V?1.5:2),fx,fy);k(m.at+1.75,.38,1,W/2,innerHeight/2);events.push({k:'whoosh',t:m.at+1.8})}
     else if(m.hold>=1)k(m.at+m.hold*.62,.5,V?1.04:1.08,fx,fy)}}
-  if(m.out){m.hit=m.at+.95;p.dead=m.hit;events.push({k:'slam',t:m.hit})}M.push(m)}
+  if(m.out){m.hit=m.at+.95;if(p)p.log.push({t:m.hit,dead:true,name:nm});else m.youOut=1;events.push({k:'slam',t:m.hit})}M.push(m)}
  D=t+.4;let c={z:1,x:innerWidth/2,y:innerHeight/2};K.forEach((k,i)=>{k.f=i?cam(K[i-1],k.t):c});if(K[0]&&K[0].t<=0)K[0].f=K[0];seek(0);return{duration:D,events}};
 window.seek=t=>{let sc=0;for(const m of M)if(t>=m.push)sc+=m.h*(m.push<=0?1:out((t-m.push)/.22));const ch=$('#chat').clientHeight;
  let mood={},talk={},hit=null,draft='';
- for(const m of M){const a=t>=m.at,s=t>=m.ts&&!a;m.r.style.top=ch-sc+m.y+'px';m.r.style.visibility=t>=m.push?'visible':'hidden';m.b.style.visibility=a?'visible':'hidden';m.b.style.transform=m.from=='sys'?'none':`scale(${a?.7+.3*back((t-m.at)/.2):0})`;
+ for(const m of M){if(!m.r)continue;const a=t>=m.at,s=t>=m.ts&&!a,top=ch-sc+m.y;m.r.style.display=top<-m.h-60||top>ch+400?'none':'flex';if(m.join&&a)mood[m.join]='smug';m.r.style.top=ch-sc+m.y+'px';m.r.style.visibility=t>=m.push?'visible':'hidden';m.b.style.visibility=a?'visible':'hidden';m.b.style.transform=m.from=='sys'?'none':`scale(${a?.7+.3*back((t-m.at)/.2):0})`;
   if(m.d){m.d.style.display=s?'flex':'none';if(s)[...m.d.children].forEach((d,j)=>{d.style.opacity=.35+.65*Math.max(0,Math.sin(t*8-j*.9))})}
   if(m.you&&s){const c=[...m.text];draft=c.slice(0,Math.ceil(c.length*cl((t-m.ts+.12)/(m.at-m.ts-.1)))).join('')}
   if(s&&P[m.from])talk[m.from]=1;if(a){if(m.everyone)for(const k in P)mood[k]=m.everyone;if(m.mood)mood[m.from]=m.mood}
   if(m.out){const h=t-m.hit;if(h>=0){hit=m;m.k.style.background='#ff2f55';m.k.style.transform=`scale(${1.08+.5*Math.exp(-h*7)})`}else m.k.style.background=m.k.style.transform=''}}
  $('#tx').textContent=draft;$('#tx').style.color='#fff';$('#txt').style.justifyContent=$('#tx').offsetWidth>$('#txt').clientWidth-8?'flex-end':'flex-start';$('#ph').style.display=draft?'none':'inline';$('#cur').style.opacity=draft||t%1<.5?1:0;$('#send').style.background=draft?'#fff':'#3a3d46';$('#send').style.color=draft?'#101114':'#8f919d';
  if(V){const l=draft.slice(-1).toLowerCase();document.querySelectorAll('#kb i').forEach(k=>k.style.background=l&&k.textContent==l?'#6a6d78':'#2f3138')}
- for(const k in P){const p=P[k],dt=t-p.dead,X=dt>=0,md=X?'dead':hit&&t-hit.hit<1.8?'worry':mood[k];p.emo.textContent=EMO[md]||'';p.logo.style.filter=X?'grayscale(1) brightness(.6)':'none';p.logo.style.transform=!X&&md=='worry'?`translateX(${2.5*Math.sin(t*38+p.i)}px)`:'none';
-  p.st.textContent=X?'Deleted':talk[k]?'typing…':'Online';p.st.style.color=X?'#ff5c7a':talk[k]?'#fff':'#4fd08a';p.el.style.borderColor=X?'#ff2f55':talk[k]?p.color:'transparent';p.el.style.background=X?'#ff2f5522':p.color+(talk[k]?'55':'22');p.el.style.transform=dt>=0?`scale(${1+.18*Math.exp(-dt*6)})`:'none'}
- $('#sub').textContent=`${Object.values(P).filter(p=>t<p.dead).length} of ${S.players.length} AIs online`;
+ for(const k in P){const p=P[k],L=p.log.findLast(l=>l.t<=t),X=L.dead,dt=X?t-L.t:-1,md=X?'dead':hit&&t-hit.hit<1.8?'worry':mood[k];p.emo.textContent=EMO[md]||'';p.logo.style.filter=X?'grayscale(1) brightness(.6)':'none';p.logo.style.transform=!X&&md=='worry'?`translateX(${2.5*Math.sin(t*38+p.i)}px)`:'none';
+  p.nm.textContent!=L.name&&(p.nm.textContent=L.name);p.st.textContent=X?'Deleted':talk[k]?'typing…':'Online';p.st.style.color=X?'#ff5c7a':talk[k]?'#fff':'#4fd08a';p.el.style.borderColor=X?'#ff2f55':talk[k]?p.color:'transparent';p.el.style.background=X?'#ff2f5522':p.color+(talk[k]?'55':'22');p.el.style.transform=dt>=0?`scale(${1+.18*Math.exp(-dt*6)})`:'none'}
+ $('#sub').textContent=`${Object.values(P).filter(p=>!p.log.findLast(l=>l.t<=t).dead).length} of ${S.players.length} AIs online`;
  let h=hit?t-hit.hit:9,sh=h<9?24*Math.exp(-h*6):0;if(sh<.3)sh=0;
  const key=K.findLast(k=>k.t<=t),c=key?cam(key,t):{z:1,x:innerWidth/2,y:innerHeight/2},W=innerWidth,H=innerHeight,z=Math.max(1,c.z)+(sh?.03:0);
  const tx=cl(W/2-c.x*z,W-W*z,0),ty=cl(H/2-c.y*z,H-H*z,0);
  $('#stage').style.transform=`translate(${tx+sh*Math.sin(t*97)}px,${ty+sh*Math.cos(t*83)}px) scale(${z})`;
- let who=null,wt=0,pv=null;const sp=[];for(const m of M){if(m.from=='sys')continue;sp.push([m.ts,m.from]);if(m.out)sp.push([m.hit,'red'],[m.end-.3,'none'])}for(const[a,w]of sp)if(t>=a&&w!=who){pv=who;who=w;wt=a}
+ let who=null,wt=0,pv=null;const sp=[];for(const m of M){if(m.from=='sys'||m.from=='round')continue;sp.push([m.ts,m.from]);if(m.out)sp.push([m.hit,'red'],[m.end-.3,'none'])}for(const[a,w]of sp)if(t>=a&&w!=who){pv=who;who=w;wt=a}
  const gf=out((t-wt)/.35);document.querySelectorAll('.glow').forEach(g=>g.style.opacity=g.dataset.k==who?gf:g.dataset.k==pv?1-gf:0);
- $('#flash').style.opacity=h<9?.7*Math.exp(-h*8):0;const g=$('#big');g.style.display=h>.12&&h<1.3?'block':'none';if(h<1.3){g.textContent='HE SAID IT';g.style.transform=`rotate(-4deg) scale(${(1+1.5*Math.exp(-(h-.12)*16))*(1-out((h-1.15)/.15))})`}};
+ const rd=M.find(m=>m.from=='round'&&t>=m.at&&t<m.end),R=$('#round');R.style.display=rd?'flex':'none';if(rd){const q=t-rd.at,e=rd.last?1:cl((rd.end-t)/.18);R.textContent=rd.text;R.style.fontSize=(rd.size||(V?150:210))*(V&&rd.size?.62:1)*(.6+.4*back(q/.25))+'px';R.style.opacity=Math.min(cl(q/.1),e)}
+ const kd=S.kick&&t>=S.kick;$('#ph').textContent=kd?"You can't message this group":'Message the group';if(kd)$('#cur').style.opacity=0;
+ $('#flash').style.opacity=h<9?.7*Math.exp(-h*8):0;const g=$('#big');g.style.display=h>.12&&h<1.3?'block':'none';if(h<1.3){g.textContent=hit.big||'HE SAID IT';g.style.fontSize=Math.min(V?165:220,innerWidth*.9/(g.textContent.length*.6))+'px';g.style.transform=`rotate(-4deg) scale(${(1+1.5*Math.exp(-(h-.12)*16))*(1-out((h-1.15)/.15))})`}};
 </script></body></html>

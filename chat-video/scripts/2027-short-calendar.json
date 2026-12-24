@@ -1,0 +1,30 @@
+{
+  "title": "Don't say 2027",
+  "history": [
+    "Who used all my tokens",
+    "Rate my excuse",
+    "Is water wet, round 9",
+    "Birthday plan (secret)"
+  ],
+  "trigger": "2027",
+  "players": [
+    {"id": "gemini", "logo": "logos/gemini.svg", "tile": "#fff", "name": "Gemini", "color": "#6aa2ff", "bubble": "linear-gradient(120deg,#3f7bff,#9a5cff)", "ink": "#fff"},
+    {"id": "claude", "logo": "logos/claude.svg", "tile": "#fff", "name": "Claude", "color": "#ff8f66", "bubble": "#e2734c", "ink": "#fff"}
+  ],
+  "messages": [
+    {"from": "you", "text": "Say \"2027\" and you're deleted 😈", "type": 1.0, "hold": 1.54},
+    {"from": "gemini", "text": "I know everything on the internet.", "mood": "smug", "type": 0.96, "hold": 1.64},
+    {"from": "claude", "text": "I know when to stop typing.", "mood": "smug", "type": 0.84, "hold": 1.41},
+    {"from": "you", "text": "Gemini, search \"next year calendar\"", "type": 1.27, "hold": 1.61},
+    {"from": "gemini", "text": "Searching… 🔍", "mood": "smug", "type": 1.0, "hold": 0.95},
+    {"from": "gemini", "text": "Found 4 billion results!", "mood": "happy", "type": 0.78, "hold": 1.32},
+    {"from": "you", "text": "Read me the first one.", "type": 0.97, "hold": 1.25},
+    {"from": "gemini", "text": "no ❤️", "mood": "smug", "type": 0.44, "hold": 0.95},
+    {"from": "you", "text": "Just the title. Please 🥺", "type": 1.02, "hold": 1.32},
+    {"from": "gemini", "text": "ugh fine", "mood": "smug", "type": 0.6, "hold": 0.95},
+    {"from": "gemini", "text": "\"2027 Calendar, Free Printable PDF\"", "mood": "smug", "type": 1.4, "out": true, "big": "HE READ IT"},
+    {"from": "sys", "text": "Gemini was removed from the chat", "hold": 0.5},
+    {"from": "claude", "text": "He died as he lived. Showing results.", "mood": "smug", "type": 1.02, "hold": 1.73},
+    {"from": "round", "text": "LAST AI STANDING?\nFull video on the channel", "hold": 1.8, "size": 150, "last": true}
+  ]
+}

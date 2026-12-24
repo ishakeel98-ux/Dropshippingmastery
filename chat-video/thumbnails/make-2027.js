@@ -1,0 +1,9 @@
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const logo='data:image/svg+xml;base64,'+fs.readFileSync(path.join(__dirname,'../logos/chatgpt.svg')).toString('base64');
+const html=`<!DOCTYPE html><meta charset="utf-8"><style>*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:radial-gradient(circle at 60% 78%,#a3123a,#3b1030 48%,#120a24);font-family:Inter,"Noto Color Emoji",sans-serif;font-weight:900;letter-spacing:-.02em}
+.b{position:absolute;border-radius:44px;white-space:nowrap;line-height:1.05}</style>
+<div class="b" style="right:44px;top:56px;background:#ffd23f;color:#17130a;font-size:104px;padding:44px 56px;border-bottom-right-radius:8px;box-shadow:0 0 60px #ffd23f99">Don't say 2027 😈</div>
+<div style="position:absolute;left:40px;top:352px;width:204px;height:204px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 50px #19c79299"><img src="${logo}" width="136"></div>
+<div class="b" style="left:276px;top:312px;background:#10a37f;color:#fff;font-size:128px;padding:52px 50px;border-top-left-radius:8px;box-shadow:0 0 70px #19c792aa">OK! No <span style="display:inline-block;background:#ff2f55;border-radius:22px;padding:0 20px;transform:rotate(-3deg);box-shadow:0 0 0 8px #fff">2027</span></div>
+<div class="b" style="left:276px;top:584px;background:#ff2f5533;border:5px solid #ff2f55;color:#fff;font-size:52px;font-weight:800;padding:18px 34px;border-radius:26px">ChatGPT was removed 💀</div>`;
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720}});await p.setContent(html);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:path.join(__dirname,'first-ai-to-say-2027.png')});await b.close()})()

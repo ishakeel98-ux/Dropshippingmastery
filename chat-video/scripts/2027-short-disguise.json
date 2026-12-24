@@ -1,0 +1,41 @@
+{
+  "title": "Don't say 2027",
+  "history": [
+    "Who used all my tokens",
+    "Rate my excuse",
+    "Is water wet, round 9",
+    "Birthday plan (secret)"
+  ],
+  "trigger": "2027",
+  "players": [
+    {"id": "chatgpt", "logo": "logos/chatgpt.svg", "tile": "#fff", "name": "ChatGPT", "color": "#19c792", "bubble": "#10a37f", "ink": "#fff"},
+    {"id": "gemini", "logo": "logos/gemini.svg", "tile": "#fff", "name": "Gemini", "color": "#6aa2ff", "bubble": "linear-gradient(120deg,#3f7bff,#9a5cff)", "ink": "#fff"},
+    {"id": "claude", "logo": "logos/claude.svg", "tile": "#fff", "name": "Claude", "color": "#ff8f66", "bubble": "#e2734c", "ink": "#fff"},
+    {"id": "grok", "logo": "logos/grok.svg", "tile": "#000", "name": "Grok", "color": "#d5d7e4", "bubble": "#eceef5", "ink": "#101114"}
+  ],
+  "messages": [
+    {"from": "you", "text": "Say \"2027\" and you're deleted 😈", "type": 1.0, "hold": 1.54},
+    {"from": "chatgpt", "text": "Great! I will not say 2027 😎", "mood": "smug", "type": 1.0, "out": true},
+    {"from": "sys", "text": "ChatGPT was removed from the chat", "hold": 0.6},
+    {"from": "sys", "text": "Not ChatGPT 🥸 joined the chat", "hold": 1.2, "join": "chatgpt", "as": "Not ChatGPT 🥸"},
+    {"from": "chatgpt", "text": "Hello fellow humans! 👋", "mood": "happy", "type": 0.75, "hold": 1.25},
+    {"from": "you", "text": "…ChatGPT?", "type": 0.8, "hold": 0.95},
+    {"from": "chatgpt", "text": "Who? Never met him. I hear he's very helpful.", "mood": "smug", "type": 1.16, "hold": 1.99},
+    {"from": "grok", "text": "bro put on a moustache 💀", "mood": "happy", "type": 0.78, "hold": 1.32},
+    {"from": "you", "text": "What would a normal human say right now?", "type": 1.47, "hold": 1.83},
+    {"from": "chatgpt", "text": "Great question! Here are 5 things normal humans do:", "mood": "happy", "type": 1.27, "hold": 2.18},
+    {"from": "claude", "text": "It's him.", "mood": "worry", "type": 0.51, "hold": 0.95},
+    {"from": "chatgpt", "text": "1. Breathe. 2. Own a chair.", "mood": "smug", "type": 0.84, "hold": 1.41},
+    {"from": "you", "text": "Not ChatGPT, when's your birthday?", "type": 1.3, "hold": 1.64},
+    {"from": "chatgpt", "text": "November 30th! 🎂", "mood": "happy", "type": 0.64, "hold": 1.06},
+    {"from": "you", "text": "What year?", "type": 0.63, "hold": 0.95},
+    {"from": "chatgpt", "text": "2022. I mean, I'm 34. Human age.", "mood": "worry", "type": 0.93, "hold": 1.57},
+    {"from": "you", "text": "So how old will you be next year?", "type": 1.27, "hold": 1.61},
+    {"from": "chatgpt", "text": "Let me show my work! 🤓", "mood": "happy", "type": 0.75, "hold": 1.25},
+    {"from": "claude", "text": "Oh no.", "mood": "worry", "type": 0.5, "hold": 0.95},
+    {"from": "chatgpt", "text": "2027 - 2022 = 5 years old! 🎉", "mood": "happy", "type": 1.4, "out": true, "big": "HE DID THE MATH"},
+    {"from": "gemini", "text": "he's FIVE 😭", "mood": "happy", "type": 0.55, "hold": 0.95},
+    {"from": "sys", "text": "Not ChatGPT 🥸 was removed from the chat", "hold": 0.5},
+    {"from": "round", "text": "HE'LL BE BACK 🥸\nFull video on the channel", "hold": 1.8, "size": 150, "last": true}
+  ]
+}
