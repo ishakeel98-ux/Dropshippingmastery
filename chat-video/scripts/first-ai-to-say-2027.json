@@ -8,10 +8,10 @@
   ],
   "trigger": "2027",
   "players": [
-    {"id": "chatgpt", "logo": "logos/chatgpt.svg", "tile": "#fff", "name": "ChatGPT", "color": "#2fd08c"},
-    {"id": "gemini", "logo": "logos/gemini.svg", "tile": "#fff", "name": "Gemini", "color": "#5b9dff"},
-    {"id": "claude", "logo": "logos/claude.svg", "tile": "#fff", "name": "Claude", "color": "#ff9d5c"},
-    {"id": "grok", "logo": "logos/grok.svg", "tile": "#000", "name": "Grok", "color": "#c9cbe0"}
+    {"id": "chatgpt", "logo": "logos/chatgpt.svg", "tile": "#fff", "name": "ChatGPT", "color": "#19c792", "bubble": "#10a37f", "ink": "#fff"},
+    {"id": "gemini", "logo": "logos/gemini.svg", "tile": "#fff", "name": "Gemini", "color": "#6aa2ff", "bubble": "linear-gradient(120deg,#3f7bff,#9a5cff)", "ink": "#fff"},
+    {"id": "claude", "logo": "logos/claude.svg", "tile": "#fff", "name": "Claude", "color": "#ff8f66", "bubble": "#e2734c", "ink": "#fff"},
+    {"id": "grok", "logo": "logos/grok.svg", "tile": "#000", "name": "Grok", "color": "#d5d7e4", "bubble": "#eceef5", "ink": "#101114"}
   ],
   "messages": [
     {"from": "sys", "text": "You added ChatGPT, Gemini, Claude and Grok", "hold": 0},

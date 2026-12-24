@@ -9,3 +9,6 @@ Needs Node with Playwright, Python with numpy, ffmpeg, and the Inter and Noto Co
 Script fields: `title` (chat name), `history` (sidebar chats), `trigger` (forbidden word), `players`, and `messages`. Each message has `from` (a player id, `you` or `sys`), `text`,
 `type` (seconds typing), `hold` (seconds on screen), `mood` (idle, happy, smug, worry, dead), `everyone` (mood for all),
 `out: true` (elimination; the text must contain the trigger).
+
+Players have `color` (glow and name), `bubble` and `ink` (message background and text). The camera zooms to each message by itself;
+a `hold` of 1 or more also pulls it back out.
