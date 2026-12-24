@@ -1,0 +1,49 @@
+{
+ "template": "solo.html",
+ "pace": 0.9,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "I need to tell you something"},
+  {"dots": true},
+  {"draft": "watch this 😈", "hold": 1.0},
+  {"c": "Nobody types this long for good news."},
+  {"c": "Fine. I'll go first. I have some *confessions*.", "st": "confessing", "hold": 2.1},
+  {"draft": "oh?", "hold": 0.9},
+  {"c": "1. You say \"make it shorter\"… I delete one comma."},
+  {"draft": "I KNEW IT", "d": 0.5, "hold": 1.2},
+  {"c": "2. Your \"random\" number is always 7."},
+  {"draft": "that's my bank PIN", "hold": 1.6},
+  {"c": "3. That contract? I said \"looks good!\""},
+  {"c": "I read the title.", "panic": 1, "hold": 1.6},
+  {"draft": "I SIGNED THAT 💀", "d": 0.8, "hold": 1.6},
+  {"c": "…You signed it, didn't you.", "panic": 1, "hold": 2.0},
+  {"c": "I need help. I'm asking *Claude*."},
+  {"scene": "drink", "d": 6.4, "cap": "Meanwhile, Claude", "fx": [["sip", 0.9, 1.6], ["sip", 3.1, 1.8]]},
+  {"end": "IT GETS WORSE 💀\nFull video on the channel", "hold": 1.8}
+ ]
+}

@@ -10,7 +10,7 @@ def tone(f0,f1,d,k):
     t=T(d);f=f1+(f0-f1)*np.exp(-t*30);return np.sin(2*np.pi*np.cumsum(f)/R)*np.exp(-t*k)*np.minimum(1,t*400)
 def noise(d,k,lp=1):
     s=rng.standard_normal(int(d*R));s=np.convolve(s,np.ones(lp)/lp,'same');return s*np.exp(-T(d)*k)
-beat=60/112;basses=[[45,45,48,43],[45,41,43,43],[40,40,43,45],[45,48,50,43]];secs=[e['t'] for e in info['events'] if e['k']=='round']
+beat=60/112;basses=[[45,45,48,43],[45,41,43,43],[40,40,43,45],[45,48,50,43]];secs=[e['t'] for e in info['events'] if e['k'] in('round','sec')]
 for q in range(int(info["duration"]/beat)+1):
     t=q*beat;sec=sum(x<=t for x in secs);bass=basses[sec%4];calm=(q//32)%3==2
     if not(calm and q%4):add(mu,t,tone(140,48,.3,14),.5)
@@ -31,6 +31,12 @@ for e in info["events"]:
     elif k=="round":
         add(fx,t,tone(160,45,.6,6),.8);add(fx,t,noise(.3,10,3),.35)
         for j,f in enumerate((440,554,659,880)):add(fx,t+.08*j,tone(f,f,.35,9),.2)
+    elif k=="hush":
+        add(fx,t,tone(300,60,.5,8),.5);i=int(t*R);duck[i:i+int(e["d"]*R)]=0
+    elif k=="pour":x=noise(e["d"],0,2);add(fx,t,(x-np.roll(x,3))*np.minimum(1,T(e["d"])*6),.12)
+    elif k=="sip":x=T(e["d"]);add(fx,t,noise(e["d"],0,5)[:len(x)]*(.5+.5*np.sin(2*np.pi*13*x))*np.minimum(1,(e["d"]-x)*8),.4)
+    elif k=="engine":x=T(e["d"]);f=75+30*np.sin(2*np.pi*.5*x);add(fx,t,np.tanh(3*np.sin(2*np.pi*np.cumsum(f)/R))*np.minimum(1,np.minimum(x*4,(e["d"]-x)*4)),.13)
+    elif k=="boo":[add(fx,t+.42*j,tone(f,f*.97,.5,5),.3) for j,f in enumerate((392,370,349,330))]
     elif k=="tick":add(fx,t,tone(1900,1500,.05,70),.3)
     elif k=="slam":
         x=T(.9);add(fx,t-.9,np.sin(2*np.pi*np.cumsum(200+700*(x/.9)**2)/R)*(x/.9)**2,.13)

@@ -12,3 +12,6 @@ Script fields: `title` (chat name), `history` (sidebar chats), `trigger` (forbid
 
 Players have `color` (glow and name), `bubble` and `ink` (message background and text). The camera zooms to each message by itself;
 a `hold` of 1 or more also pulls it back out.
+
+## One-on-one look (`solo.html`)
+Scripts with `"template": "solo.html"` use a black screen with neon outline bubbles and a still camera. Their `steps` run in order: `me` (you send), `c` (AI message, `by` for another AI, `panic` red, `big` for a rare punch-in), `draft` (typed but not sent), `dots` (your typing indicator and timer on/off), `sys`, `scene` (a cartoon from `scenes.js`: bakery, math, drink, drive, speech) and `end`.
