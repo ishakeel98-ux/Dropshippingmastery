@@ -1,0 +1,47 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "you run my restaurant now", "hold": 0.8},
+  {"sys": "Claude joined the chat", "hold": 0.7},
+  {"me": "can I see the menu", "hold": 0.83},
+  {"c": "Of course. Chapter 1: *Water*.", "by": "claude"},
+  {"me": "chapter?", "hold": 0.75},
+  {"c": "Before we discuss food, we must discuss thirst.", "by": "claude"},
+  {"scene": "menu", "d": 6, "cap": "The 12-page menu", "fx": [["type", 0.6, 3.6]]},
+  {"me": "I've been here for 3 hours", "hold": 1.02},
+  {"c": "You're nearly at the salads.", "by": "claude"},
+  {"me": "do you have fries", "hold": 0.81},
+  {"c": "Page 11. But please don't skip ahead.", "by": "claude", "hold": 1.4},
+  {"me": "just tell me what's good", "hold": 0.98},
+  {"c": "What *is* good? See appendix B.", "by": "claude", "hold": 1.6},
+  {"sys": "⭐ \"I finished the menu. I'm retired now.\"", "hold": 1.9},
+  {"end": "DID YOU SKIP TO PAGE 11?\nFull video on the channel", "hold": 1.8}
+ ]
+}

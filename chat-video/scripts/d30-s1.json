@@ -1,0 +1,49 @@
+{
+ "template": "solo.html",
+ "pace": 0.93,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "driving test. one mistake and you fail", "hold": 0.8},
+  {"c": "Certainly! I'd be happy to drive!"},
+  {"me": "start the car", "hold": 0.75},
+  {"c": "Great idea! Here are 5 ways to start a car:", "ty": 0.7},
+  {"me": "just press the button", "hold": 0.9},
+  {"c": "That was number 5!", "hold": 1.3},
+  {"me": "now park next to the hotel", "hold": 1.02},
+  {"c": "Easy. I've parked *thousands* of cars."},
+  {"me": "where", "hold": 0.75},
+  {"c": "In stories.", "hold": 1.4},
+  {"scene": "parking", "d": 6.4, "cap": "ChatGPT is parking", "fx": [["slam", 1, 0], ["slam", 1.7, 0], ["whoosh", 3.7, 0], ["pour", 4.45, 1], ["ding", 4.8, 0]]},
+  {"me": "you're in a SWIMMING POOL", "hold": 1.0},
+  {"c": "You said *carpool*.", "big": 1, "hold": 1.8},
+  {"me": "I did not", "hold": 0.75},
+  {"c": "I'm sorry for the confusion. And the water.", "hold": 1.6},
+  {"sys": "ChatGPT failed 💀", "hold": 1.2},
+  {"end": "GEMINI IS STILL DRIVING 🚗\nFull video on the channel", "hold": 1.8}
+ ]
+}

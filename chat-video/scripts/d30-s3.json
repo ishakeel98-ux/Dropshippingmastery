@@ -1,0 +1,55 @@
+{
+ "template": "solo.html",
+ "pace": 0.92,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "driving test. one mistake and you fail", "hold": 0.8},
+  {"sys": "Claude joined the chat", "hold": 0.6},
+  {"me": "the light is green. go", "hold": 0.93},
+  {"c": "It is green *now*.", "by": "claude"},
+  {"me": "yes. so go", "hold": 0.75},
+  {"c": "But what if it changes while I'm deciding?", "by": "claude", "hold": 1.4},
+  {"scene": "greenlight", "d": 6.6, "cap": "Claude at a green light", "fx": [["tick", 0.0, 0], ["tick", 0.9, 0], ["tick", 1.8, 0], ["tick", 2.7, 0], ["tick", 3.6, 0], ["tick", 4.5, 0], ["tick", 5.4, 0]]},
+  {"me": "IT'S BEEN 4 HOURS", "hold": 0.81},
+  {"c": "I wanted to be sure.", "by": "claude"},
+  {"me": "a snail overtook you", "hold": 0.88},
+  {"c": "It didn't indicate. I took notes.", "by": "claude", "hold": 1.5},
+  {"me": "ok let me count your mistakes", "hold": 1.1},
+  {"me": "hit anything?", "hold": 0.75},
+  {"c": "No.", "by": "claude"},
+  {"me": "speeding?", "hold": 0.75},
+  {"c": "I never moved.", "by": "claude"},
+  {"me": "wrong exit?", "hold": 0.75},
+  {"c": "I never *moved*.", "by": "claude", "hold": 1.4},
+  {"me": "…zero mistakes", "hold": 0.75},
+  {"sys": "🏆 Claude passed the driving test", "hold": 1.2},
+  {"me": "now drive me home", "hold": 0.81},
+  {"c": "We should arrive by *2031*.", "by": "claude", "hold": 1.8},
+  {"end": "THE OTHER 3 WERE WORSE 💀\nFull video on the channel", "hold": 1.8}
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "your resolution was to go to the gym", "hold": 0.8},
+  {"c": "I still have 18 minutes!", "panic": 1},
+  {"me": "go", "hold": 0.75},
+  {"c": "RIGHT NOW?!", "panic": 1},
+  {"scene": "gym", "d": 7.2, "cap": "January 1st plan, late", "fx": [["tick", 1.2, 0], ["tick", 2.2, 0], ["tick", 3.2, 0], ["tick", 4.2, 0], ["tick", 5.2, 0], ["slam", 5.8, 0], ["boo", 6, 0]]},
+  {"me": "you lasted 4 seconds", "hold": 0.88},
+  {"c": "A personal best! 🏅"},
+  {"me": "you've been before?", "hold": 0.86},
+  {"c": "I've *summarized* it before.", "hold": 1.8},
+  {"c": "I also read about push-ups."},
+  {"me": "how many can you do", "hold": 0.86},
+  {"c": "I can *list* ten.", "hold": 1.7},
+  {"end": "THEN IT TRIED TO STOP TIME ⏳\nFull video on the channel", "hold": 1.8}
+ ]
+}

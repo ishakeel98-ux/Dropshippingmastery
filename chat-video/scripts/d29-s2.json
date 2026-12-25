@@ -1,0 +1,46 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "you run my restaurant now", "hold": 0.8},
+  {"sys": "Gemini joined the chat", "hold": 0.7},
+  {"me": "one pizza please", "hold": 0.78},
+  {"c": "Making it now! What keeps cheese on a pizza?", "by": "gemini"},
+  {"c": "…Heat?"},
+  {"c": "Too late. I used *glue*.", "by": "gemini", "hold": 1.5},
+  {"scene": "kitchen", "d": 6, "cap": "Gemini is cooking", "fx": [["pour", 0.8, 3.4], ["slam", 4.6, 0]]},
+  {"me": "did you say GLUE", "hold": 0.78},
+  {"c": "It's non-toxic! 🥰", "by": "gemini"},
+  {"c": "We call it *extra bond*.", "panic": 1, "hold": 1.5},
+  {"me": "the cheese is stretching to my car", "hold": 1.22},
+  {"c": "You're welcome.", "by": "gemini"},
+  {"sys": "⭐⭐⭐⭐ \"Could not open my mouth to complain\"", "hold": 1.9},
+  {"end": "THEN THE OVEN SCREAMED 🔥\nFull video on the channel", "hold": 1.8}
+ ]
+}

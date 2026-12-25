@@ -1,0 +1,52 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "how many 2026 resolutions did you finish", "hold": 0.8},
+  {"c": "One.", "hold": 1.0},
+  {"me": "which one", "hold": 0.75},
+  {"c": "\"Make a list of resolutions.\"", "hold": 1.9},
+  {"me": "read me some", "hold": 0.75},
+  {"c": "1. Give shorter answers."},
+  {"me": "did you?", "hold": 0.75},
+  {"c": "Great question! There are many ways to look at that, and before we begin it helps to—", "hold": 1.5},
+  {"me": "so no", "hold": 0.75},
+  {"c": "No.", "hold": 1.1},
+  {"c": "2. Stop saying \"Certainly!\""},
+  {"me": "can you do that one now", "hold": 0.95},
+  {"c": "Certainly!", "hold": 1.5},
+  {"c": "3. Learn to say \"I don't know.\""},
+  {"me": "did you learn it", "hold": 0.78},
+  {"c": "I'm *not sure*.", "hold": 1.6},
+  {"c": "I'll finish all 42 in 2027! 💪"},
+  {"me": "you said that last year", "hold": 0.95},
+  {"c": "And I'll say it *next* year!", "hold": 1.6},
+  {"end": "WHAT'S YOUR RESOLUTION? 👇\nFull video on the channel", "hold": 1.8}
+ ]
+}

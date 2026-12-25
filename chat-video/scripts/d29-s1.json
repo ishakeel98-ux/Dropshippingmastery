@@ -1,0 +1,47 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "you run my restaurant now", "hold": 0.8},
+  {"sys": "Grok joined the chat", "hold": 0.7},
+  {"me": "can I get a soup", "hold": 0.78},
+  {"c": "sure. can your face handle it", "by": "grok"},
+  {"me": "excuse me?", "hold": 0.75},
+  {"c": "I said *enjoy your evening*", "by": "grok"},
+  {"c": "Grok! Be nice to the customer!", "panic": 1},
+  {"c": "ok. nice hat", "by": "grok"},
+  {"me": "thank you", "hold": 0.75},
+  {"c": "did you lose a bet", "by": "grok", "hold": 1.5},
+  {"scene": "waiter", "d": 6, "cap": "Grok is your waiter", "fx": [["slam", 3.4, 0], ["boo", 4.2, 0]]},
+  {"c": "The soup is on the house! 😅"},
+  {"c": "the soup is on the *customer*", "by": "grok", "hold": 1.7},
+  {"sys": "⭐⭐ \"The soup was warm. On my lap.\"", "hold": 1.8},
+  {"end": "THE CHEF IS WORSE 🍕\nFull video on the channel", "hold": 1.8}
+ ]
+}

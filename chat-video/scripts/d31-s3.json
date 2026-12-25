@@ -1,0 +1,46 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "1 minute until 2027", "hold": 0.8},
+  {"c": "I'm NOT ready!", "panic": 1},
+  {"me": "too late", "hold": 0.75},
+  {"c": "*HOLD THE CLOCK*", "panic": 1, "hold": 1.0},
+  {"scene": "clock", "d": 7, "cap": "ChatGPT vs midnight", "fx": [["tick", 0.0, 0], ["tick", 0.6, 0], ["tick", 1.2, 0], ["tick", 1.7999999999999998, 0], ["tick", 2.4, 0], ["tick", 3.0, 0], ["tick", 3.5999999999999996, 0], ["tick", 4.2, 0], ["tick", 4.8, 0], ["slam", 5.55, 0]]},
+  {"scene": "newyear", "d": 6.6, "cap": "Happy New Year!", "fx": [["slam", 0.25, 0], ["whoosh", 0.67, 0], ["whoosh", 1.09, 0], ["whoosh", 1.51, 0], ["whoosh", 1.93, 0], ["whoosh", 2.35, 0], ["whoosh", 2.77, 0], ["whoosh", 3.19, 0], ["whoosh", 3.61, 0], ["whoosh", 4.03, 0], ["whoosh", 4.45, 0], ["whoosh", 4.87, 0], ["whoosh", 5.29, 0], ["whoosh", 5.71, 0]]},
+  {"me": "happy new year ChatGPT 🎆", "hold": 0.98},
+  {"c": "I didn't finish anything. 😔"},
+  {"me": "nobody does", "hold": 0.75},
+  {"me": "I bought a chair to learn guitar", "hold": 1.4},
+  {"c": "That's… *beautiful*. 🥹"},
+  {"me": "see you in 2027", "hold": 0.76},
+  {"c": "Certainly! 🎆", "hold": 1.8},
+  {"end": "HAPPY 2027! 🎆\nFull video on the channel", "hold": 2}
+ ]
+}
