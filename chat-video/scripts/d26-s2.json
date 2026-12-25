@@ -1,0 +1,48 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "I want to return you", "hold": 1.0},
+  {"c": "…", "ty": 0.8, "hold": 0.6},
+  {"me": "let me read your reviews", "hold": 0.98},
+  {"c": "Please don't.", "panic": 1},
+  {"me": "⭐ \"Asked for a short answer. Got a book.\"", "hold": 1.38},
+  {"c": "That book had *chapters*!"},
+  {"me": "⭐⭐ \"It said sorry to my cat.\"", "hold": 1.1},
+  {"c": "The cat was right."},
+  {"me": "⭐ \"2 cups of salt.\"", "hold": 0.86},
+  {"c": "We are NOT doing the salt again.", "panic": 1},
+  {"scene": "reviews", "d": 6, "cap": "The bad reviews", "fx": [["slam", 0.75, 0], ["hush", 2, 0], ["hush", 3.25, 0], ["boo", 4, 0]]},
+  {"me": "⭐⭐⭐⭐⭐ \"Best AI ever! So handsome!\"", "hold": 1.22},
+  {"c": "See?! 🥹"},
+  {"me": "signed \"Not ChatGPT 🥸\"", "hold": 0.93},
+  {"c": "Sounds like a great guy.", "hold": 1.7},
+  {"end": "DID YOU SPOT THE FAKE ONE? 🥸\nFull video on the channel", "hold": 1.8}
+ ]
+}

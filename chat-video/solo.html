@@ -19,7 +19,7 @@
 <div class="ty" id="tl"><div class="av"><img></div><div class="d"><i></i><i></i><i></i></div></div><div class="ty" id="tr"><div class="d" style="--c:#ffd23f"><i></i><i></i><i></i></div></div>
 <div id="eye">👁 Only you can see this</div><div id="comp"><div id="dr"></div><div id="go">↑</div></div><div id="note">Scripted comedy. These are not real AI replies.</div></div><div id="sc"><svg></svg><div id="cap"></div></div><div id="timer"><i></i><span></span></div><svg id="lg" width="0" height="0" style="position:absolute"></svg><div id="flash"></div><div id="end"></div><script src="scenes.js"></script><script>
 const $=s=>document.querySelector(s),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>1-(1-cl(x))**3,back=x=>{x=cl(x);return 1+2.2*(x-1)**3+1.2*(x-1)**2};
-let S,V,M=[],D=[],DT=[],TY=[],ST=[],BIG=[],SC=[],T0=null,T1=null,END,Q,P={},cb,F;
+let S,V,M=[],D=[],DT=[],TY=[],ST=[],BIG=[],SC=[],PI=[],T0=null,T1=null,END,Q,P={},cb,F;
 const px=(e,o)=>{for(const k in o)e.style[k]=o[k]+'px'};
 const fmt=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*(.+?)\*/g,'<em>$1</em>').replace(/(\p{Extended_Pictographic}(\uFE0F|\u200D\p{Extended_Pictographic})*)/gu,'<span class="e">$1</span>');
 function init(s){S=s;V=innerHeight>innerWidth;for(const p of s.players)P[p.id]=p;$('#lg').innerHTML=s.players.map(p=>`<symbol id="lg-${p.id}" viewBox="0 0 100 100"><image href="${p.src}" width="100" height="100"/></symbol>`).join('');$('#sc svg').setAttribute('viewBox',V?'360 -527 1200 2133':'0 0 1920 1080');$('#cap').style.top=(V?300:44)+'px';$('#cap').style.fontSize=(V?70:68)+'px';const A=s.players[0],mx=V?40:190,W=innerWidth,H=innerHeight,cy=V?1440:H-190;F=V?56:60;
@@ -34,6 +34,7 @@ function init(s){S=s;V=innerHeight>innerWidth;for(const p of s.players)P[p.id]=p
   if(q.sec)ev('sec',t);
   if(q.dots===true){dots=true;DT.push([t,1e9]);T0??=t;ev('pop',t,{i:0});t+=.5}
   if(q.dots===false){erase();dots=false;DT.at(-1)[1]=t;ev('hush',t,{d:q.hush||2.2});t+=.3}
+  if(q.pill)PI.push([t,q.pill]);
   if(q.st)ST.push([t,q.st]);
   if(q.draft!==undefined){erase();if(q.draft){const d=q.d||cl([...q.draft].length*.055,.3,2);D.push({text:q.draft,a:t,ty:d,b:1e9});ev('type',t,{d});t+=d+(q.hold??.75+q.draft.length*.022)*pace}else t+=(q.hold??.3)*pace}
   if(q.me){erase();const d=q.d||cl(q.me.length*.05,.3,1.4);D.push({text:q.me,a:t,ty:d,b:t+d+.25});ev('type',t,{d});t+=d+.25;if(q.stop){DT.at(-1)[1]=t;T1=t}ev('send',t);row('me',bub(q.me,{w:V?820:1150,big:q.big}),'#ffd23f',{big:q.big});t+=(q.hold??.8)*pace}
@@ -54,6 +55,7 @@ function seek(t){
  const d=D.findLast(x=>t>=x.a&&t<x.b);let txt='';if(d){const c=[...d.text];let k=Math.ceil(c.length*cl((t-d.a)/d.ty));if(d.er&&t>=d.er)k=Math.floor(c.length*(1-cl((t-d.er)/(d.b-d.er))));txt=c.slice(0,k).join('')}
  const cur=t%1<.55||d&&t-d.a<d.ty?'|':'';$('#dr').className=txt?'':'ph';$('#dr').textContent=txt?txt+cur:'Message';$('#eye').style.opacity=dt&&txt?1:0;$('#comp').style.borderColor=txt?'#ffd23f':'#3a3a46';$('#go').style.background=txt?'#ffd23f':'#33333d';$('#go').style.color=txt?'#000':'#888';
  const T=$('#timer');T.style.display=T0!==null&&t>=T0?'flex':'none';if(T0!==null){const s=Math.floor(Math.min(t,T1??1e9)-T0);T.lastChild.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');T.firstChild.style.opacity=T1&&t>T1?.2:t%1<.6?1:.25}
+ const pl=PI.findLast(x=>t>=x[0]);if(pl){T.style.display='flex';T.firstChild.style.display='none';T.lastChild.textContent=pl[1];T.style.transform=`scale(${1+.3*Math.exp(-(t-pl[0])*6)})`}if(END&&t>=END.t)T.style.display='none';
  const b=BIG.findLast(x=>t>=x-.0);let z=1,f=0;if(b!==undefined){const a=t-b;z=1+.12*(a<.12?a/.12:1-ease((a-1.5)/.8));f=.35*Math.exp(-a*8)}$('#cam').style.transform=`scale(${z})`;$('#flash').style.opacity=f;
  const sn=SC.find(x=>t>=x[0]&&t<x[1]);$('#sc').style.display=sn?'block':'none';if(sn){const a=t-sn[0],d=sn[1]-sn[0];$('#sc svg').innerHTML=SCENES[sn[2]](a,d);$('#cap').textContent=sn[3];$('#sc').style.clipPath=`circle(${Math.min(cl(a/.3),cl((d-a)/.22))*75}% at 50% 50%)`}
  const e=$('#end');e.style.display=END&&t>=END.t?'flex':'none';if(END&&t>=END.t)e.style.opacity=cl((t-END.t)/.2);

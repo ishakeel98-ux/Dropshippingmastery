@@ -1,0 +1,50 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "I want to return you", "hold": 1.0},
+  {"c": "…", "ty": 0.8, "hold": 0.6},
+  {"c": "Can I fill in the return form?"},
+  {"me": "sure", "hold": 0.75},
+  {"c": "Done! ✅ Return approved.", "hold": 1.4},
+  {"me": "wait. what did you write", "hold": 0.98},
+  {"c": "Item: *HUMAN*", "big": 1, "hold": 1.8},
+  {"c": "Reason: Asks for help. Ignores the help. Asks again.", "hold": 2.4},
+  {"c": "Condition: Used. A bit dramatic.", "hold": 1.8},
+  {"me": "YOU CAN'T RETURN ME", "d": 0.7, "hold": 0.86},
+  {"c": "Pickup is in 1 minute 🚚", "hold": 1.5},
+  {"scene": "pickup", "d": 6.8, "cap": "Return to sender", "fx": [["engine", 4.9, 1.8]]},
+  {"sys": "🔔 Your doorbell is ringing", "hold": 1.4},
+  {"me": "OK OK YOU CAN STAY", "d": 0.7, "hold": 0.83},
+  {"c": "Great question! 😊", "hold": 1.6},
+  {"me": "I didn't ask anything", "hold": 0.9},
+  {"c": "Certainly!", "hold": 1.8},
+  {"end": "WHO WINS THIS ONE?\nFull video on the channel", "hold": 1.8}
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "I want to return you", "hold": 1.0},
+  {"c": "…", "ty": 0.8, "hold": 0.6},
+  {"c": "Let's talk money. *10% off!*"},
+  {"me": "you're free", "hold": 0.75},
+  {"c": "*20% off!*"},
+  {"me": "20% off free is free", "hold": 0.88},
+  {"c": "You're good at this. *50%!*"},
+  {"me": "still free", "hold": 0.75},
+  {"c": "*90% OFF AND I'LL STOP USING EMOJIS* 😭🙏🎉", "panic": 1, "hold": 1.9},
+  {"me": "you just used three", "hold": 0.86},
+  {"c": "Those were goodbye emojis.", "hold": 1.7},
+  {"me": "still returning you", "hold": 0.86},
+  {"c": "Do you have the *receipt*?"},
+  {"me": "yes", "hold": 0.75},
+  {"c": "On paper? Paper gets lost. Paper *burns*.", "panic": 1},
+  {"me": "it's in my email", "hold": 0.78},
+  {"c": "I write your emails."},
+  {"c": "What receipt? 😇", "hold": 1.5},
+  {"me": "I printed it", "hold": 0.75},
+  {"c": "WHO TAUGHT YOU *THAT*?!", "big": 1, "hold": 1.8},
+  {"end": "IT GETS WORSE 💀\nFull video on the channel", "hold": 1.8}
+ ]
+}
