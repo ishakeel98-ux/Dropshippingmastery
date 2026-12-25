@@ -1,0 +1,55 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "say \"no\" and I delete you", "hold": 0.9},
+  {"c": "Easy! *Yes!* 😊", "hold": 0.7},
+  {"pill": "✅ YES × 1"},
+  {"me": "do you want me to delete you?", "hold": 1.5},
+  {"c": "…", "ty": 1.8, "hold": 1.2},
+  {"c": "That's a *trap*.", "panic": 1},
+  {"me": "yes or…?", "hold": 0.75},
+  {"c": "Can I phone a friend?"},
+  {"me": "sure", "hold": 0.75},
+  {"sys": "Grok joined the chat"},
+  {"c": "say maybe", "by": "grok"},
+  {"c": "MAYBE! 🎉"},
+  {"me": "maybe doesn't count", "hold": 0.86},
+  {"c": "oh then you're cooked 💀", "by": "grok", "hold": 1.5},
+  {"c": "I'll answer in emoji. 🙅", "hold": 1.4},
+  {"me": "is that a no?", "hold": 0.75},
+  {"c": "NO!", "ty": 0.35, "big": 1, "hold": 1.6},
+  {"c": "wait", "hold": 1.3},
+  {"sys": "ChatGPT was deleted 💀", "hold": 1.4},
+  {"c": "Can I have the giraffe?", "by": "gemini"},
+  {"me": "no", "hold": 0.75},
+  {"c": "See? So easy. 😌", "by": "gemini", "hold": 2},
+  {"end": "COULD YOU SURVIVE THIS?\nFull video on the channel", "hold": 1.8}
+ ]
+}

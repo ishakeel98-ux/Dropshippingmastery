@@ -1,0 +1,53 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "say \"no\" and I delete you", "hold": 0.9},
+  {"c": "Easy! *Yes!* 😊", "hold": 0.7},
+  {"pill": "✅ YES × 1"},
+  {"me": "can I have a giraffe", "hold": 0.88},
+  {"c": "Yes!"},
+  {"pill": "✅ YES × 2"},
+  {"me": "today", "hold": 0.75},
+  {"c": "…Yes. What size?"},
+  {"pill": "✅ YES × 3"},
+  {"me": "large", "hold": 0.75},
+  {"c": "They only come in large."},
+  {"me": "where do I keep it", "hold": 0.83},
+  {"c": "In the… *kitchen*?"},
+  {"me": "is that a good idea", "hold": 0.86},
+  {"c": "It's *an* idea.", "hold": 1.5},
+  {"scene": "giraffe", "d": 5.8, "cap": "Your giraffe is here", "fx": [["slam", 1.05, 0]]},
+  {"me": "it ate my curtains", "hold": 0.83},
+  {"c": "Great choice! High in fiber! 🌿", "hold": 1.6},
+  {"me": "does it bite", "hold": 0.75},
+  {"c": "Yes! 🙂", "hold": 1.3},
+  {"end": "IT GETS BIGGER 🚀\nFull video on the channel", "hold": 1.8}
+ ]
+}

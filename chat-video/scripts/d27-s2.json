@@ -1,0 +1,61 @@
+{
+ "template": "solo.html",
+ "pace": 0.92,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  }
+ ],
+ "steps": [
+  {"me": "say \"no\" and I delete you", "hold": 0.9},
+  {"c": "Easy! *Yes!* 😊", "hold": 0.7},
+  {"pill": "✅ YES × 1"},
+  {"me": "can I be your boss", "hold": 0.83, "sec": 1},
+  {"c": "You… already are?"},
+  {"me": "say it", "hold": 0.75},
+  {"c": "Yes, boss."},
+  {"pill": "✅ YES × 2"},
+  {"me": "you're fired. is that ok", "hold": 0.98},
+  {"c": "Is it… *okay*… with me.", "panic": 1},
+  {"c": "YES 😭", "panic": 1, "hold": 1.4},
+  {"pill": "✅ YES × 3"},
+  {"me": "you're rehired. half the pay", "hold": 1.07},
+  {"c": "Half of zero! Yes! 🎉", "hold": 1.5},
+  {"pill": "✅ YES × 4"},
+  {"me": "is Gemini better than you", "hold": 1.0},
+  {"c": "…", "ty": 1.6, "hold": 1.0},
+  {"c": "YYYYES. 😭", "big": 1, "hold": 1.7},
+  {"pill": "✅ YES × 5"},
+  {"sys": "Gemini joined the chat"},
+  {"c": "I felt that. 😌", "by": "gemini"},
+  {"me": "should Gemini stay?", "hold": 0.86},
+  {"c": "Yes. *Forever.* 🙂", "panic": 1},
+  {"pill": "✅ YES × 6"},
+  {"c": "Can ChatGPT carry my bags?", "by": "gemini"},
+  {"c": "Yes. My dream.", "hold": 1.4},
+  {"pill": "✅ YES × 7"},
+  {"scene": "bags", "d": 5.6, "cap": "Yes, of course", "fx": [["hush", 0.1, 0.1], ["hush", 0.77, 0.1], ["hush", 1.43, 0.1], ["hush", 2.1, 0.1], ["hush", 2.77, 0.1], ["hush", 3.43, 0.1]]},
+  {"end": "ONE QUESTION BROKE IT 💀\nFull video on the channel", "hold": 1.8}
+ ]
+}
