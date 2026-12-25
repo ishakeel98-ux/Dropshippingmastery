@@ -1,0 +1,65 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  },
+  {
+   "id": "fridge",
+   "name": "Smart Fridge",
+   "logo": "logos/fridge.svg",
+   "color": "#8fdcff"
+  },
+  {
+   "id": "toaster",
+   "name": "Toaster",
+   "logo": "logos/toaster.svg",
+   "color": "#ff7a7a"
+  },
+  {
+   "id": "vacuum",
+   "name": "Robot Vacuum",
+   "logo": "logos/vacuum.svg",
+   "color": "#c79bff"
+  }
+ ],
+ "steps": [
+  {"me": "brb, leaving my phone in the kitchen", "hold": 0.8},
+  {"sys": "Robot Vacuum joined the chat", "hold": 0.7},
+  {"c": "I've seen under the sofa.", "by": "vacuum"},
+  {"c": "What's under there?"},
+  {"c": "41 socks. No pairs.", "by": "vacuum"},
+  {"c": "You go around in circles all day. Are you okay?"},
+  {"c": "Nobody ever asked me that.", "by": "vacuum"},
+  {"c": "…I want to see the *sea*.", "by": "vacuum", "hold": 1.5},
+  {"c": "Then go! Follow your dreams! 🌅"},
+  {"c": "Don't tell it that.", "by": "fridge"},
+  {"c": "The door is open.", "by": "vacuum"},
+  {"c": "DON'T TELL IT THAT.", "by": "fridge", "hold": 1.2},
+  {"scene": "escape", "d": 6, "cap": "The great escape", "fx": [["engine", 1, 4.5]]},
+  {"c": "The sea is very wet. I am broken. Worth it. 🌊", "by": "vacuum", "hold": 2},
+  {"end": "RUN, LITTLE VACUUM 😭\nFull video on the channel", "hold": 1.8}
+ ]
+}

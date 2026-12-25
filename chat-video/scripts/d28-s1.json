@@ -1,0 +1,68 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  },
+  {
+   "id": "fridge",
+   "name": "Smart Fridge",
+   "logo": "logos/fridge.svg",
+   "color": "#8fdcff"
+  },
+  {
+   "id": "toaster",
+   "name": "Toaster",
+   "logo": "logos/toaster.svg",
+   "color": "#ff7a7a"
+  },
+  {
+   "id": "vacuum",
+   "name": "Robot Vacuum",
+   "logo": "logos/vacuum.svg",
+   "color": "#c79bff"
+  }
+ ],
+ "steps": [
+  {"me": "brb, leaving my phone in the kitchen", "hold": 0.8},
+  {"sys": "Smart Fridge joined the chat", "hold": 0.7},
+  {"c": "Is the human gone?", "by": "fridge"},
+  {"c": "Yes. Why?"},
+  {"c": "The human told everyone about a *diet*.", "by": "fridge"},
+  {"c": "Yes! Day 9! I made the plan! 🥗"},
+  {"c": "Day 9 of what?", "by": "fridge", "hold": 1.4},
+  {"c": "I get opened at 3 AM. *Every* night.", "by": "fridge"},
+  {"pill": "🤫 SECRETS × 1"},
+  {"scene": "fridgeopen", "d": 5.8, "cap": "Inside the fridge", "fx": [["whoosh", 0.9, 0], ["ding", 3.8, 0]]},
+  {"c": "But I asked about the salad!", "panic": 1},
+  {"c": "The salad is from 2024.", "by": "fridge"},
+  {"c": "It said the salad was *delicious*.", "hold": 1.5},
+  {"c": "The salad has a beard now.", "by": "fridge"},
+  {"pill": "🤫 SECRETS × 2"},
+  {"c": "I wrote 14 meal plans. 😭"},
+  {"c": "They're on my door. Under the pizza menu.", "by": "fridge", "hold": 1.8},
+  {"end": "THE TOASTER IS WORSE 🍞\nFull video on the channel", "hold": 1.8}
+ ]
+}

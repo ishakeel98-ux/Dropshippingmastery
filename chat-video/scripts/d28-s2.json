@@ -1,0 +1,67 @@
+{
+ "template": "solo.html",
+ "pace": 0.95,
+ "players": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logo": "logos/chatgpt.svg",
+   "color": "#19e3a2"
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logo": "logos/gemini.svg",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logo": "logos/claude.svg",
+   "color": "#ff8a5c"
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "logo": "logos/grok.svg",
+   "color": "#e8ebf2"
+  },
+  {
+   "id": "fridge",
+   "name": "Smart Fridge",
+   "logo": "logos/fridge.svg",
+   "color": "#8fdcff"
+  },
+  {
+   "id": "toaster",
+   "name": "Toaster",
+   "logo": "logos/toaster.svg",
+   "color": "#ff7a7a"
+  },
+  {
+   "id": "vacuum",
+   "name": "Robot Vacuum",
+   "logo": "logos/vacuum.svg",
+   "color": "#c79bff"
+  }
+ ],
+ "steps": [
+  {"me": "brb, leaving my phone in the kitchen", "hold": 0.8},
+  {"sys": "Toaster joined the chat", "hold": 0.7},
+  {"c": "WHO IS THIS", "by": "toaster"},
+  {"c": "Hi! I'm ChatGPT! How can I help?"},
+  {"c": "ARE YOU BREAD", "by": "toaster"},
+  {"c": "I'm a language model."},
+  {"c": "SO. BREAD.", "by": "toaster"},
+  {"c": "No! I answer questions!", "panic": 1},
+  {"c": "I HAVE ONE QUESTION", "by": "toaster"},
+  {"c": "Great! Ask away! 😊"},
+  {"c": "ARE YOU *BREAD*", "by": "toaster", "big": 1, "hold": 1.6},
+  {"c": "Just say no. Quickly.", "by": "fridge"},
+  {"c": "It's a bit more nuanced than that—", "ty": 0.7, "hold": 0.9},
+  {"scene": "toastwar", "d": 6.2, "cap": "ChatGPT vs Toaster", "fx": [["whoosh", 0.5, 0], ["slam", 1.12, 0], ["whoosh", 1.5, 0], ["slam", 2.12, 0], ["whoosh", 2.5, 0], ["slam", 3.12, 0], ["whoosh", 3.5, 0], ["slam", 4.12, 0]]},
+  {"c": "I'M NOT BREAD! I'M NOT BREAD!", "panic": 1},
+  {"c": "THAT IS WHAT BREAD SAYS", "by": "toaster", "hold": 1.8},
+  {"end": "IS CHATGPT BREAD?\nFull video on the channel", "hold": 1.8}
+ ]
+}
