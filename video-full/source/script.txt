@@ -1,0 +1,222 @@
+#teaser
+N~By Friday, one of your lies will erase someone you love.|And you'll have three days to get him back.~El viernes, una de tus mentiras borrará a alguien que amas.|Y tendrás tres días para recuperarlo.
+#bed
+N~To understand, you need to know one thing. You lie.|Small lies. About thirty a day.~Para entenderlo, tienes que saber algo. Tú mientes.|Mentiras pequeñas. Unas treinta al día.
+M~I'm on my way!~¡Ya voy en camino!
+N~You're in bed.~Estás en la cama.
+#sweater
+M~I love it, Grandma!~¡Me encanta, abuela!
+N~It's a sweater... with a sweater drawn on it.~Es un suéter... con un suéter dibujado.
+#mom
+N~At home, there's Mom. She works two jobs, and she always says:~En casa está mamá. Tiene dos trabajos y siempre dice:
+MO~I'm fine.~Estoy bien.
+#theo
+N~And there's Theo, your little brother. He's six.|He wears a green dinosaur cape. To school. To bed. Even in the bath.~Y está Theo, tu hermanito. Tiene seis años.|Lleva una capa verde de dinosaurio. A la escuela. A la cama. Hasta en la bañera.
+N~He keeps bottle caps in a tin, so you always hear him coming.|Clink, clink, clink.~Guarda tapitas en una lata, así que siempre lo oyes llegar.|Clin, clin, clin.
+N~Theo believes everything you say. Everything.|Remember that.~Theo cree todo lo que dices. Todo.|Recuérdalo.
+#tree
+N~At recess, you hide the dog behind a tree.|It doesn't work.~En el recreo, escondes al perro detrás de un árbol.|No funciona.
+NI~Milo... what is that?~Milo... ¿qué es eso?
+M~Uh... he's a very small dog?~Eh... ¿un perro muy pequeño?
+N~Pop! His name tag is now very small.~¡Pop! Ahora su placa es muy pequeña.
+#test
+NI~Wait. Say something else. Something false.~Espera. Di otra cosa. Algo falso.
+M~I have a thousand dollars in my pocket.~Tengo mil dólares en el bolsillo.
+#coins
+N~Pop! Your pockets explode.~¡Pop! Te explotan los bolsillos.
+#japan
+M~I speak perfect Japanese.~Hablo japonés perfecto.
+N~Pop! You speak perfect Japanese.|The problem is, now you can't understand yourself.~¡Pop! Hablas japonés perfecto.|El problema es que ahora no te entiendes ni tú.
+#basket
+M~I'm the best basketball player in this school!~¡Soy el mejor jugador de básquet de la escuela!
+N~Pop! You throw without looking.|It hits the bin. It hits the principal.|And it goes in.~¡Pop! Lanzas sin mirar.|Rebota en el bote. Rebota en el director.|Y entra.
+#rules
+N~Nina, your best friend, writes down the rules.~Nina, tu mejor amiga, anota las reglas.
+N~Rule one. It has to be a real lie.~Regla uno. Tiene que ser una mentira de verdad.
+N~Rule two. You can't fix a lie with another lie.~Regla dos. No puedes arreglar una mentira con otra mentira.
+N~Rule three. It takes you literally.~Regla tres. Te toma al pie de la letra.
+#careful
+NI~So be careful, Milo.~Así que ten cuidado, Milo.
+M~I'm always careful.~Siempre tengo cuidado.
+N~Pop! For eleven seconds, you are extremely careful.~¡Pop! Durante once segundos, eres extremadamente cuidadoso.
+#comments
+N~Tell me in the comments: what's the first lie you would say?~Dime en los comentarios: ¿cuál sería tu primera mentira?
+#elephant
+N~Tuesday.~Martes.
+M~Sorry I'm late, there was an elephant on the road.~Perdón por llegar tarde, había un elefante en la calle.
+N~You turn around. There's an elephant on the road.|He's late too.~Te das la vuelta. Hay un elefante en la calle.|Él también llega tarde.
+#canteen
+N~At lunch, the cook serves you grey soup.~En el almuerzo, el cocinero te sirve sopa gris.
+M~Mmm! It tastes just like pizza!~¡Mmm! ¡Sabe igual que la pizza!
+N~Pop! The whole canteen screams with joy.|The cook tastes it. He cries. It's his best work.~¡Pop! Todo el comedor grita de alegría.|El cocinero la prueba. Llora. Es su mejor obra.
+#exam
+N~Wednesday. History test. You haven't opened the book.~Miércoles. Examen de historia. No has abierto el libro.
+M~I studied all night.~Estudié toda la noche.
+N~Pop! Suddenly you know every king, every battle, and what Napoleon had for breakfast.|Eggs.~¡Pop! De repente conoces a cada rey, cada batalla y qué desayunaba Napoleón.|Huevos.
+#night1
+N~That evening, Theo climbs onto your bed. Clink, clink, clink.~Esa noche, Theo se sube a tu cama. Clin, clin, clin.
+T~Milo? Am I still half dinosaur?~¿Milo? ¿Todavía soy mitad dinosaurio?
+N~You told him that two years ago, because he was scared of the dark.~Se lo dijiste hace dos años, porque le tenía miedo a la oscuridad.
+T~And dinosaurs are never scared of the dark, right?~Y los dinosaurios nunca le temen a la oscuridad, ¿verdad?
+N~You're looking at your phone.~Estás mirando tu celular.
+M~Of course you're half dinosaur.~Claro que eres mitad dinosaurio.
+N~Your ears pop. And you don't even notice.~Tus oídos hacen pop. Y ni siquiera te das cuenta.
+#dylan
+N~Thursday. For the first time ever, Dylan talks to you.|The most popular boy in school.~Jueves. Por primera vez en la historia, Dylan te habla.|El chico más popular de la escuela.
+D~I heard you have a giant dog.~Me dijeron que tienes un perro gigante.
+M~Yeah. And a pool. With a slide.|And my dad's an astronaut.~Sí. Y una piscina. Con tobogán.|Y mi papá es astronauta.
+N~Pop. Pop. Pop.~Pop. Pop. Pop.
+#space
+N~That last one hurts. Your dad left years ago.|Now he's floating in space, wondering what happened.|He still doesn't call.~Esa última duele. Tu papá se fue hace años.|Ahora flota en el espacio, preguntándose qué pasó.|Y sigue sin llamar.
+#dylan2
+D~Party at yours tomorrow?~¿Fiesta en tu casa mañana?
+#nina1
+N~At the end of the table, Nina is waiting with two cups of hot chocolate.|Every Thursday, since you were seven.~Al final de la mesa, Nina espera con dos tazas de chocolate caliente.|Todos los jueves, desde que tenían siete años.
+D~Do you know her?~¿La conoces?
+M~Not really.~La verdad, no.
+N~Pop.~Pop.
+#nina2
+N~Nina looks at you as if you were a stranger.|She looks at the second cup. She doesn't know why she brought it.|And she leaves.~Nina te mira como si fueras un extraño.|Mira la segunda taza. No sabe por qué la trajo.|Y se va.
+#warn
+N~You should stop there.|You don't stop there.~Deberías parar ahí.|No paras ahí.
+#party
+N~Friday night. Two hundred people in your garden.|Biscuit, the dog, is the bouncy castle.~Viernes por la noche. Doscientas personas en tu jardín.|Biscuit, el perro, es el castillo inflable.
+#text
+N~Mom texts you: "Everything okay?"|You answer: "Quiet night."~Mamá te escribe: "¿Todo bien?"|Respondes: "Noche tranquila."
+#party2
+N~Pop! The loudest party in town...|without a single sound.~¡Pop! La fiesta más ruidosa de la ciudad...|sin un solo sonido.
+N~And then, in the silence, you hear it.|Clink. Clink. Clink.~Y entonces, en el silencio, lo oyes.|Clin. Clin. Clin.
+#stairs
+T~Milo! I found the rarest one! It's for you!~¡Milo! ¡Encontré la más rara! ¡Es para ti!
+N~Everyone turns around. Somebody laughs.~Todos se dan la vuelta. Alguien se ríe.
+D~What is this? Is that your brother?~¿Y esto qué es? ¿Es tu hermano?
+#faces
+N~Two hundred faces. Two hundred phones.|It would take one second to say yes.~Doscientas caras. Doscientos celulares.|Decir que sí tomaría un segundo.
+M~No. I don't have a brother.~No. Yo no tengo hermano.
+#vanish
+N~Pop.~Pop.
+N~The gold cap falls. One step. Two steps. Three.|It rolls to your shoe.~La tapita dorada cae. Un escalón. Dos. Tres.|Rueda hasta tu zapato.
+N~There's nobody on the stairs.~No hay nadie en la escalera.
+#who
+M~Theo?~¿Theo?
+D~Who's Theo?~¿Quién es Theo?
+#cupboard
+N~You run upstairs. You open his bedroom door.|It's a cupboard.|It has always been a cupboard.~Corres arriba. Abres la puerta de su cuarto.|Es un armario.|Siempre ha sido un armario.
+#marks
+N~On the kitchen wall, Mom marks your heights in pencil.|There's only one column left. Yours.~En la pared de la cocina, mamá marca sus estaturas con lápiz.|Solo queda una columna. La tuya.
+#mom2
+M~Mom! Where's Theo?~¡Mamá! ¿Dónde está Theo?
+MO~Who, sweetheart?~¿Quién, cariño?
+N~She stops in front of the cupboard. Her hand goes up, as if to switch off a night light.|There is no night light.~Se detiene frente al armario. Levanta la mano, como para apagar una lamparita.|No hay ninguna lamparita.
+MO~I'm... fine.~Estoy... bien.
+#dogwall
+N~Only Biscuit doesn't sleep.|He rests his enormous head against the wall, right where Theo's bed used to be.|The dog remembers.~Solo Biscuit no duerme.|Apoya su enorme cabeza contra la pared, justo donde estaba la cama de Theo.|El perro se acuerda.
+#idea
+N~Saturday morning. You have an idea.|If lies come true, then it's easy.~Sábado por la mañana. Tienes una idea.|Si las mentiras se hacen realidad, es fácil.
+M~I have a brother!~¡Tengo un hermano!
+#kevin
+N~Pop! There's someone in the kitchen.|He's two metres tall. He's wearing a tie.~¡Pop! Hay alguien en la cocina.|Mide dos metros. Lleva corbata.
+K~Good morning. I'm Kevin.~Buenos días. Soy Kevin.
+M~No.~No.
+K~I made toast.~Hice tostadas.
+M~No, no, no! I have a LITTLE brother!~¡No, no, no! ¡Tengo un hermano PEQUEÑO!
+#kevin2
+N~Pop.~Pop.
+K~This is less convenient.~Esto es menos práctico.
+N~A lie can give you a brother.|It can't give you Theo.~Una mentira puede darte un hermano.|No puede darte a Theo.
+#gran
+N~There's only one person left to ask. Grandma.|She sees your face. She sees Kevin. She sighs.~Solo queda una persona. La abuela.|Ve tu cara. Ve a Kevin. Suspira.
+G~Ah. Your ears are popping.~Ah. Te hacen pop los oídos.
+M~You know?!~¡¿Tú lo sabes?!
+G~It skips a generation. Sit down.~Se salta una generación. Siéntate.
+#station
+G~When I was fifteen, my best friend Rosa moved far away.|I was so sad that I told her: "Go, then. I don't care."~Cuando tenía quince años, mi mejor amiga, Rosa, se mudó muy lejos.|Estaba tan triste que le dije: "Vete, pues. No me importa."
+G~Pop. I didn't care any more.|She cried at the station, and I was thinking about lunch.~Pop. Ya no me importaba.|Ella lloraba en la estación, y yo pensaba en el almuerzo.
+#cement
+G~A lie about a person is like cement, Milo.|For three days, it's wet. You can take it back.|After that... it's stone.~Una mentira sobre una persona es como el cemento, Milo.|Tres días está fresco. Puedes deshacerla.|Después... es piedra.
+#clock1
+N~Theo vanished on Friday, at nine in the evening.|You have until Monday. Nine o'clock.~Theo desapareció el viernes, a las nueve de la noche.|Tienes hasta el lunes. A las nueve.
+#gran2
+M~How do I take it back?~¿Cómo la deshago?
+G~Under every lie, there's a truth that's hiding. The one that hurts.|Say that one. To the people you hid it from.~Debajo de cada mentira se esconde una verdad. La que duele.|Di esa. A la gente a la que se la ocultaste.
+M~That's all?~¿Eso es todo?
+G~You'll see. It's the heaviest thing in the world.~Ya verás. Es lo más pesado del mundo.
+#door
+N~Sunday. You start with Nina.|She opens the door as if you were selling something.~Domingo. Empiezas por Nina.|Te abre la puerta como si vendieras algo.
+NI~Can I help you?~¿Te puedo ayudar?
+M~I said I didn't know you. That was a lie.|Dylan was watching, and I was afraid he'd see who I really am.|You're my best friend. And I was a coward.~Dije que no te conocía. Era mentira.|Dylan estaba mirando, y me dio miedo que viera quién soy de verdad.|Eres mi mejor amiga. Y fui un cobarde.
+N~No pop. Just silence.|As if a noise you'd been hearing for days... had finally stopped.~Ningún pop. Solo silencio.|Como si un ruido que oías desde hace días... por fin se callara.
+#punch
+N~Nina blinks. Then she punches you in the arm.~Nina parpadea. Y te da un puñetazo en el brazo.
+NI~Idiot.|Why is there a tiny man in a tie?~Idiota.|¿Por qué hay un hombrecito con corbata?
+M~That's Kevin. I'll explain on the way.~Es Kevin. Te explico en el camino.
+#mirror
+N~Monday. You've told the truth to the mirror. You've told Mom.|The cupboard is still a cupboard.~Lunes. Le dijiste la verdad al espejo. Se la dijiste a mamá.|El armario sigue siendo un armario.
+N~You hid that truth from two hundred people.|So you need two hundred people.|And tonight... is the school gala.~Le ocultaste esa verdad a doscientas personas.|Así que necesitas doscientas personas.|Y esta noche... es la gala de la escuela.
+#speech
+N~8:40. The principal is making a speech.|He thanks the lights. He thanks the chairs.~8:40. El director da un discurso.|Agradece a las luces. Agradece a las sillas.
+PR~Thank you, chair number forty-one.~Gracias, silla número cuarenta y uno.
+N~8:52. He's thanking them one by one.~8:52. Les agradece una por una.
+#bark
+N~Nina whistles. Outside, Biscuit barks.|Just once.~Nina silba. Afuera, Biscuit ladra.|Una sola vez.
+#wig
+N~The principal's notes fly away. So does his hair.~Las notas del director salen volando. Su pelo también.
+PR~And the student of the year is... Milo!~¡Y el estudiante del año es... Milo!
+#stage
+N~8:55. You're on stage.|Two hundred faces. The same ones.~8:55. Estás en el escenario.|Doscientas caras. Las mismas.
+M~I don't deserve this. I lied.|My dad's not a hero. He left. I just tell people he's busy.~No merezco esto. Mentí.|Mi papá no es un héroe. Se fue. Yo digo que está ocupado.
+M~On Friday, you asked me if I had a brother. I said no.|His name is Theo. He's six. And I was ashamed of him.~El viernes me preguntaron si tenía un hermano. Dije que no.|Se llama Theo. Tiene seis años. Y me dio vergüenza.
+#nothing
+N~Nothing. 8:58. Why isn't it working?|Look underneath, Milo.~Nada. 8:58. ¿Por qué no funciona?|Mira debajo, Milo.
+#truth
+M~No. That's not it.|I wasn't ashamed of him.|I was ashamed of me.~No. No es eso.|No me avergonzaba de él.|Me avergonzaba de mí.
+M~He wears that cape in front of everyone, and he's never scared.|And I'm scared all the time. Of you. Of what you think.~Él lleva esa capa delante de todos, y nunca tiene miedo.|Y yo tengo miedo todo el tiempo. De ustedes. De lo que piensan.
+M~My brother is the bravest person I know.|And I want him back.~Mi hermano es la persona más valiente que conozco.|Y quiero que vuelva.
+#nine
+N~Nine o'clock.~Las nueve.
+N~Nothing.~Nada.
+N~It's over. It's stone.~Se acabó. Es piedra.
+#dark
+N~And then... at the very back of the hall... in the dark.~Y entonces... al fondo de la sala... en la oscuridad.
+N~Clink.~Clin.
+#back
+N~The crowd opens. A green cape. A tin full of bottle caps.~La gente se aparta. Una capa verde. Una lata llena de tapitas.
+#hug
+T~It was dark.~Estaba oscuro.
+M~I'm so sorry.~Lo siento mucho.
+T~I wasn't scared. I counted my caps.|There's one missing.~No tuve miedo. Conté mis tapitas.|Falta una.
+#cap
+N~You open your hand. You've been holding it for three days.~Abres la mano. Llevas tres días sosteniéndola.
+T~It's the rarest one. It was for you.~Es la más rara. Era para ti.
+#mom3
+N~Behind you, a chair falls. Mom remembers everything at once.|She holds you both so tight that nobody can breathe.~Detrás de ti, cae una silla. Mamá lo recuerda todo de golpe.|Los abraza tan fuerte que nadie puede respirar.
+M~Mom? Are you okay?~¿Mamá? ¿Estás bien?
+MO~No. Not at all.~No. Para nada.
+N~And it's the most beautiful thing you've ever heard.~Y es lo más hermoso que has oído en tu vida.
+#frog
+N~Tuesday. The pool is gone.|There's just a hole, with a frog in it.~Martes. La piscina ya no está.|Solo queda un hoyo, con una rana.
+#rabbit
+N~At school, Dylan walks up to you. He looks left. He looks right.~En la escuela, Dylan se te acerca. Mira a la izquierda. Mira a la derecha.
+D~I still sleep with a stuffed rabbit.~Yo todavía duermo con un conejo de peluche.
+N~And he runs away.~Y sale corriendo.
+#stay
+N~Biscuit stays. It's the one lie you never take back.~Biscuit se queda. Es la única mentira que nunca deshaces.
+#drawer
+N~Kevin stays too. He rents a drawer from Grandma.~Kevin también se queda. Le alquila un cajón a la abuela.
+K~It's very spacious.~Es muy espacioso.
+#rosa
+N~And Grandma dials a very long number.~Y la abuela marca un número muy largo.
+G~Rosa? It's me. I'm sixty years late.|I did care.~¿Rosa? Soy yo. Llego sesenta años tarde.|Sí me importaba.
+#night2
+N~That night, Theo climbs onto your bed. Clink, clink, clink.~Esa noche, Theo se sube a tu cama. Clin, clin, clin.
+T~Milo? Why wasn't I scared of the dark?~¿Milo? ¿Por qué no me dio miedo la oscuridad?
+N~You're about to say: because you're half dinosaur. And you stop.~Estás a punto de decir: porque eres mitad dinosaurio. Y te detienes.
+#flash
+N~Wednesday night. Your phone. Your ears.|You count the days. More than three.~El miércoles por la noche. Tu celular. Tus oídos.|Cuentas los días. Más de tres.
+#lift
+N~Very slowly, you lift the green cape.~Muy despacio, levantas la capa verde.
+#tail
+N~Underneath, a small green tail is wagging.~Debajo, se mueve una colita verde.
+T~Can I tell Mom?~¿Se lo puedo decir a mamá?
+#end
+N~And you? What's the last lie you told today?|Be careful. Listen to your ears.~¿Y tú? ¿Cuál fue la última mentira que dijiste hoy?|Cuidado. Escucha tus oídos.
